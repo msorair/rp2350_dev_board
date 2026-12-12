@@ -220,342 +220,119 @@
 				)
 			)
 		)
-		(symbol "rp2350-easyedapro:BAT54C"
-			(pin_names
-				(offset 1.016)
-			)
+		(symbol "rp2350-easyedapro:TS5USBA224RSWR"
+			(pin_names (offset 0.508))
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0.635 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
+			(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "TS5USBA224RSWR" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "rp2350:TI_RSW0010A" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ts5usba224.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Description" "USB 2.0 high-speed and audio switch" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Manufacturer" "Texas Instruments" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Manufacturer Part" "TS5USBA224RSWR" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(symbol "TS5USBA224RSWR_0_1"
+				(rectangle (start -8.89 8.89) (end 8.89 -8.89)
+					(stroke (width 0.254) (type default)) (fill (type background))
 				)
 			)
-			(property "Value" "BAT54C"
-				(at -6.35 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
+			(symbol "TS5USBA224RSWR_1_1"
+				(pin bidirectional line (at -12.7 2.54 0) (length 3.81)
+					(name "D-" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin bidirectional line (at -12.7 5.08 0) (length 3.81)
+					(name "D+" (effects (font (size 1.27 1.27))))
+					(number "10" (effects (font (size 1.27 1.27))))
+				)
+				(pin power_in line (at -12.7 0 0) (length 3.81)
+					(name "VAUDIO" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin input line (at -12.7 -2.54 0) (length 3.81)
+					(name "VBUS" (effects (font (size 1.27 1.27))))
+					(number "9" (effects (font (size 1.27 1.27))))
+				)
+				(pin input line (at -12.7 -5.08 0) (length 3.81)
+					(name "ASEL" (effects (font (size 1.27 1.27))))
+					(number "8" (effects (font (size 1.27 1.27))))
+				)
+				(pin power_in line (at -12.7 -7.62 0) (length 3.81)
+					(name "GND" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin bidirectional line (at 12.7 2.54 180) (length 3.81)
+					(name "D-/L" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+				(pin bidirectional line (at 12.7 5.08 180) (length 3.81)
+					(name "D+/R" (effects (font (size 1.27 1.27))))
+					(number "7" (effects (font (size 1.27 1.27))))
+				)
+				(pin bidirectional line (at 12.7 -2.54 180) (length 3.81)
+					(name "L" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin bidirectional line (at 12.7 -5.08 180) (length 3.81)
+					(name "R" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
 				)
 			)
-			(property "Footprint" "rp2350:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
-				(at 1.905 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
+			(embedded_fonts no)
+		)
+		(symbol "rp2350-easyedapro:TPS2116DRLR"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U" (at 0 12.7 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "TPS2116DRLR" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "rp2350:TI_DRL0008A" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2116.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Description" "2.5 A automatic power multiplexer" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Manufacturer" "Texas Instruments" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Manufacturer Part" "TPS2116DRLR" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(symbol "TPS2116DRLR_0_1"
+				(rectangle (start -8.89 8.89) (end 8.89 -8.89)
+					(stroke (width 0.254) (type default)) (fill (type background))
 				)
 			)
-			(property "Datasheet" "http://www.diodes.com/_files/datasheets/ds11005.pdf"
-				(at -2.032 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
+			(symbol "TPS2116DRLR_1_1"
+				(pin power_in line (at -12.7 5.08 0) (length 3.81)
+					(name "VIN1" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin power_in line (at -12.7 2.54 0) (length 3.81)
+					(name "VIN2" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+				(pin input line (at -12.7 0 0) (length 3.81)
+					(name "PR1" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin input line (at -12.7 -2.54 0) (length 3.81)
+					(name "MODE" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin power_in line (at -12.7 -5.08 0) (length 3.81)
+					(name "GND" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin power_out line (at 12.7 5.08 180) (length 3.81)
+					(name "VOUT" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line (at 12.7 2.54 180) (length 3.81)
+					(name "VOUT" (effects (font (size 1.27 1.27))))
+					(number "7" (effects (font (size 1.27 1.27))))
+				)
+				(pin open_collector line (at 12.7 0 180) (length 3.81)
+					(name "ST" (effects (font (size 1.27 1.27))))
+					(number "8" (effects (font (size 1.27 1.27))))
 				)
 			)
-			(property "Description" "dual schottky barrier diode, common cathode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "schottky diode common cathode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BAT54C_0_1"
-				(polyline
-					(pts
-						(xy -3.175 -1.27) (xy -3.175 1.27) (xy -1.27 0) (xy -3.175 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 1.27) (xy -1.905 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 0) (xy 1.905 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.905 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -0.635 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -1.27) (xy -0.635 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -1.27) (xy 0.635 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.905 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 0.635 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.905 1.27) (xy 1.905 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.175 -1.27) (xy 3.175 1.27) (xy 1.27 0) (xy 3.175 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BAT54C_1_1"
-				(pin passive line
-					(at -7.62 0 0)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
+			(embedded_fonts no)
 		)
 		(symbol "power:GND"
 			(power global)
@@ -9414,7 +9191,7 @@
 		)
 		(uuid "3b3833d6-d705-4d15-ba74-bfc434c39dfb")
 	)
-	(label "USB_D-"
+	(label "USB_SW_D-"
 		(at 241.3 132.08 0)
 		(effects
 			(font
@@ -9618,7 +9395,7 @@
 		)
 		(uuid "9b689546-d93f-4a93-a738-cadc7a8b993a")
 	)
-	(label "USB_D+"
+	(label "USB_SW_D+"
 		(at 241.3 124.46 0)
 		(effects
 			(font
@@ -16720,23 +16497,6 @@
 		(at 146.05 48.26)
 		(uuid "369073a5-fb01-4d32-86b6-751e1bf02947")
 	)
-	(symbol (lib_id "rp2350-easyedapro:BAT54C") (at 195.58 38.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "aff81e5e-e196-4a84-990e-5d9a472ea273")
-		(property "Reference" "D1" (at 195.58 32 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "BAT54C" (at 195.58 34 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "rp2350:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR" (at 195.58 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "https://www.diodes.com/datasheet/download/BAT54C.pdf" (at 195.58 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Description" "Dual Schottky common cathode" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer Part" "BAT54C-7-F" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Manufacturer" "DIODES" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Supplier Part" "C134405" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "Supplier" "LCSC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(property "LCSC Part Name" "BAT54C-7-F SOT-23" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
-		(pin "1" (uuid "f5394e86-5074-49f8-ba48-2c113ff68b29")) (pin "2" (uuid "a995b3a6-ffeb-41f8-8e60-d2de82183d15")) (pin "3" (uuid "f01f039b-d199-43f1-ae42-15863a875ce5"))
-		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "D1") (unit 1))))
-	)
-	(global_label "VBUS" (shape passive) (at 187.96 38.1 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c789444e-22b7-4968-8e2b-4615ce3d1745"))
-	(global_label "5V_EXT" (shape passive) (at 203.2 38.1 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "de243b60-1f88-4fee-a410-4a76553391a6"))
-	(global_label "+5V" (shape passive) (at 195.58 43.18 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "98352e5a-f0fd-4537-8579-707c3925a2f1"))
 	(global_label "VBUS" (shape passive) (at 139.7 30.48 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bed8a071-614b-4c8d-a91f-8e87683f9305"))
 	(symbol (lib_id "power:PWR_FLAG") (at 182.88 59.69 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9cc3c0bc-e546-44d5-b4e3-ac95b3af1eb8")
 		(property "Reference" "#FLG01" (at 182.88 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -16749,7 +16509,7 @@
 		(property "Value" "PWR_FLAG" (at 199 56 0) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "701c933a-6062-432c-afb7-bdc677eede37")) (instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "#FLG02") (unit 1))))
 	)
-	(global_label "+5V" (shape passive) (at 199.39 59.69 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6ce006c8-dbd2-47c6-a0a5-f313b672ff70"))
+	(global_label "VBUS" (shape passive) (at 199.39 59.69 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6ce006c8-dbd2-47c6-a0a5-f313b672ff70"))
 	(symbol (lib_id "power:PWR_FLAG") (at 215.9 59.69 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3234e0c9-688e-44e4-a28a-2c944fb649d0")
 		(property "Reference" "#FLG03" (at 215.9 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "Value" "PWR_FLAG" (at 215 56 0) (effects (font (size 1.27 1.27))))
@@ -16778,4 +16538,157 @@
 		(property "Value" "PWR_FLAG" (at 148.59 137.16 0) (effects (font (size 1.27 1.27))))
 		(pin "1" (uuid "f655f5bd-3cc9-4442-8119-7007e2e2b85f")) (instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "#FLG06") (unit 1))))
 	)
+	(symbol (lib_id "rp2350-easyedapro:TS5USBA224RSWR") (at 101.6 247.65 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "5fb0850b-c992-4d19-983f-ba8b04999818")
+		(property "Reference" "U5" (at 101.6 234.95 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TS5USBA224RSWR" (at 101.6 237.49 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "rp2350:TI_RSW0010A" (at 101.6 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ts5usba224.pdf" (at 101.6 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "USB 2.0 high-speed and audio switch" (at 101.6 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Texas Instruments" (at 101.6 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer Part" "TS5USBA224RSWR" (at 101.6 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "74345784-4b34-4dbb-961b-9ec20309b825"))
+		(pin "2" (uuid "23f53452-0473-4402-96bc-cd4f1527f356"))
+		(pin "3" (uuid "165da735-1abf-468f-8ff8-f14d6e404af0"))
+		(pin "4" (uuid "1da26b28-b31e-4d98-96d4-df75d342e659"))
+		(pin "5" (uuid "7e7aa081-87cf-4544-a9a6-86e0425e2236"))
+		(pin "6" (uuid "77921909-8811-41b6-84ca-b347ea5ddb98"))
+		(pin "7" (uuid "47bd40e6-24a8-4723-9f84-17c723f50855"))
+		(pin "8" (uuid "282d37ad-e832-4133-b28f-3ada39566cd9"))
+		(pin "9" (uuid "ddc73df8-67cc-4de0-9529-266574f543d9"))
+		(pin "10" (uuid "d64be2ee-4dd4-41d2-834e-4048c711eeeb"))
+		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "U5") (unit 1))))
+	)
+	(wire (pts (xy 88.9 245.11) (xy 76.2 245.11)) (stroke (width 0) (type default)) (uuid "015881e5-a308-431b-b158-78fd5d0ed138"))
+	(label "USB_D-" (at 76.2 245.11 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4fa8ce31-c8b8-43ee-b5a3-deeb28995d0f"))
+	(wire (pts (xy 88.9 242.57) (xy 76.2 242.57)) (stroke (width 0) (type default)) (uuid "c6c93ee6-9ab9-4830-90d1-6e6007eb6688"))
+	(label "USB_D+" (at 76.2 242.57 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "dcefef5f-c8f3-49dc-a9fa-734cdc1a7cc9"))
+	(wire (pts (xy 88.9 247.65) (xy 76.2 247.65)) (stroke (width 0) (type default)) (uuid "09f6807e-f965-4575-8be4-858928047227"))
+	(global_label "3V3" (shape passive) (at 76.2 247.65 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6f58b7f7-0891-411b-9a27-9e7389693465"))
+	(wire (pts (xy 88.9 250.19) (xy 76.2 250.19)) (stroke (width 0) (type default)) (uuid "b2c81265-38c7-418e-b3d0-7a6105226e62"))
+	(global_label "VBUS" (shape passive) (at 76.2 250.19 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "38a0e6b3-67d3-4129-a710-9e5f73df1af8"))
+	(wire (pts (xy 88.9 252.73) (xy 76.2 252.73)) (stroke (width 0) (type default)) (uuid "76be7fad-2161-4f11-81ba-6837be38ad8a"))
+	(global_label "GND" (shape passive) (at 76.2 252.73 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "15345e24-d6c4-46df-aa54-987b47980d9c"))
+	(wire (pts (xy 88.9 255.27) (xy 76.2 255.27)) (stroke (width 0) (type default)) (uuid "a2a3d15b-d7cc-4327-9cc3-42b2cb14e58d"))
+	(global_label "GND" (shape passive) (at 76.2 255.27 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a33fcb07-7009-464c-b8e6-c55fc1416648"))
+	(wire (pts (xy 114.3 245.11) (xy 127 245.11)) (stroke (width 0) (type default)) (uuid "07c5fc13-2ba4-49f3-84dd-a4f227413392"))
+	(label "USB_SW_D-" (at 114.3 245.11 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6f738738-f73a-41ed-9fe6-79ec3cb13242"))
+	(wire (pts (xy 114.3 242.57) (xy 127 242.57)) (stroke (width 0) (type default)) (uuid "fe18bc70-ec50-4247-b34f-843b2abad416"))
+	(label "USB_SW_D+" (at 114.3 242.57 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ce23bcd5-164e-424c-8c7b-db4d282ae1aa"))
+	(no_connect (at 114.3 250.19) (uuid "8e6110dd-629e-4ef7-a73b-f8c240f85e7b"))
+	(no_connect (at 114.3 252.73) (uuid "e34982bc-5c46-4791-907f-91601006264f"))
+	(symbol (lib_id "rp2350-easyedapro:电阻") (at 137.16 247.65 90) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "fc4beb9b-7a8d-4fac-91d6-6a0d9f2bbf8b")
+		(property "Reference" "R17" (at 140.97 246.38 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100kΩ" (at 140.97 248.92 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "rp2350:R0402" (at 137.16 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer Part" "0402WGF1003TCE" (at 137.16 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "UNI-ROYAL" (at 137.16 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier" "LCSC" (at 137.16 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier Part" "C25741" (at 137.16 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ca6d3291-ad4d-4370-b250-47e23db5fae3"))
+		(pin "2" (uuid "c4ec056a-b9cb-4718-a74d-71c91187aa09"))
+		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "R17") (unit 1))))
+	)
+	(wire (pts (xy 137.16 242.57) (xy 137.16 240.03)) (stroke (width 0) (type default)) (uuid "0226ffaa-825e-41b7-8e0b-1fd7ddd614c2"))
+	(global_label "VBUS" (shape passive) (at 137.16 240.03 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "310d29a6-c8b0-40e3-b85a-037db88071db"))
+	(wire (pts (xy 137.16 252.73) (xy 137.16 255.27)) (stroke (width 0) (type default)) (uuid "19d10ee6-d066-4734-8504-032da3cd5ed6"))
+	(global_label "GND" (shape passive) (at 137.16 255.27 270) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3b1735de-a9d0-4c41-9506-fd8400380864"))
+	(symbol (lib_id "rp2350-easyedapro:CapAcitance") (at 157.48 247.65 90) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "311fa6e3-a449-492a-b9c5-f1dfdf7fe271")
+		(property "Reference" "C21" (at 161.29 246.38 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 161.29 248.92 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "rp2350:C0402" (at 157.48 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer Part" "CL05B104KO5NNNC" (at 157.48 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Samsung" (at 157.48 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier" "LCSC" (at 157.48 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier Part" "C1525" (at 157.48 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "019a2d4b-c389-40a6-8fb5-4ae19a8ae059"))
+		(pin "2" (uuid "17be5cf7-12d5-436e-a5bf-316ba625988c"))
+		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "C21") (unit 1))))
+	)
+	(wire (pts (xy 157.48 242.57) (xy 157.48 240.03)) (stroke (width 0) (type default)) (uuid "357ecaaa-835b-4301-add5-3843b3bf1280"))
+	(global_label "3V3" (shape passive) (at 157.48 240.03 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "55e57294-49a3-4fbf-9ae4-b065bedc03b7"))
+	(wire (pts (xy 157.48 252.73) (xy 157.48 255.27)) (stroke (width 0) (type default)) (uuid "158c2018-d32e-4874-8d1f-ab56a5aa9394"))
+	(global_label "GND" (shape passive) (at 157.48 255.27 270) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3802c59f-2f3b-49b3-8de5-431fbfa52d95"))
+	(symbol (lib_id "rp2350-easyedapro:TPS2116DRLR") (at 233.68 247.65 0) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "d3d590d2-9425-4f12-ada4-e4496b70d1be")
+		(property "Reference" "U6" (at 233.68 234.95 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "TPS2116DRLR" (at 233.68 237.49 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "rp2350:TI_DRL0008A" (at 233.68 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2116.pdf" (at 233.68 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "2.5 A automatic power multiplexer" (at 233.68 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Texas Instruments" (at 233.68 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer Part" "TPS2116DRLR" (at 233.68 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ea91ec31-6b07-4452-bfa4-a532e931cff6"))
+		(pin "2" (uuid "af944da6-fec6-44d5-b30f-12677c37761b"))
+		(pin "3" (uuid "fbd6b8c7-f33e-499d-a8be-3f619cd332f5"))
+		(pin "4" (uuid "307bdc2d-f251-48dd-89dd-c40c24b4e9dc"))
+		(pin "5" (uuid "630bd572-78da-42f3-ba46-c2f708384ce0"))
+		(pin "6" (uuid "f394a8e2-1af7-4d70-b201-ac4197cf0289"))
+		(pin "7" (uuid "f620f766-af02-4d15-b8b1-abc79adc1f7d"))
+		(pin "8" (uuid "a0923e1e-08d8-46c6-9fe6-dfbf9d14055c"))
+		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "U6") (unit 1))))
+	)
+	(wire (pts (xy 220.98 242.57) (xy 208.28 242.57)) (stroke (width 0) (type default)) (uuid "315fd60d-4257-41d3-ad7b-86afb8b61550"))
+	(global_label "VBUS" (shape passive) (at 208.28 242.57 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ec6a359e-5ecb-4799-9e01-7cc7c6178081"))
+	(wire (pts (xy 220.98 245.11) (xy 208.28 245.11)) (stroke (width 0) (type default)) (uuid "c8071c37-e101-4424-aef6-071a6e11a6d1"))
+	(global_label "5V_EXT" (shape passive) (at 208.28 245.11 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9ae64c01-63a8-45d5-a1fc-b584430aa03a"))
+	(wire (pts (xy 220.98 247.65) (xy 208.28 247.65)) (stroke (width 0) (type default)) (uuid "bd3e51ef-400e-4907-9bc3-f1e7fbee6a2b"))
+	(global_label "GND" (shape passive) (at 208.28 247.65 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8f16e719-e10b-4433-8462-b0b22cc3efe1"))
+	(wire (pts (xy 220.98 250.19) (xy 208.28 250.19)) (stroke (width 0) (type default)) (uuid "9505b8d8-6e23-46eb-804f-e3f6cbdf1ca0"))
+	(global_label "GND" (shape passive) (at 208.28 250.19 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a30e0fae-aba8-489f-b273-6c0e7df6eef8"))
+	(wire (pts (xy 220.98 252.73) (xy 208.28 252.73)) (stroke (width 0) (type default)) (uuid "4b7bf604-ca15-422d-af92-19128607e5cb"))
+	(global_label "GND" (shape passive) (at 208.28 252.73 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b896c3b8-9e72-4df8-a38d-94f59a199229"))
+	(wire (pts (xy 246.38 242.57) (xy 259.08 242.57)) (stroke (width 0) (type default)) (uuid "31b47eb2-6a8c-4689-99b1-621668af4046"))
+	(global_label "+5V" (shape passive) (at 259.08 242.57 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "19d56f38-be9f-4a56-b36a-5e8710f20f1a"))
+	(wire (pts (xy 246.38 245.11) (xy 259.08 245.11)) (stroke (width 0) (type default)) (uuid "09c51369-f08f-4ada-972a-04cdb613d78c"))
+	(global_label "+5V" (shape passive) (at 259.08 245.11 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "40ca2a66-ef2d-453b-95ed-08e9465be6b2"))
+	(no_connect (at 246.38 247.65) (uuid "10d0c990-8990-4b4c-9065-bad7a0b60cbe"))
+	(symbol (lib_id "rp2350-easyedapro:CapAcitance") (at 269.24 247.65 90) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "cc15a431-28c0-4027-8953-329986b0f40a")
+		(property "Reference" "C22" (at 273.05 246.38 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1uF" (at 273.05 248.92 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "rp2350:C0402" (at 269.24 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer Part" "CL05A105KO5NNNC" (at 269.24 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Samsung" (at 269.24 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier" "LCSC" (at 269.24 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier Part" "C29266" (at 269.24 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ece42971-d548-4f59-8821-f6d67930cd72"))
+		(pin "2" (uuid "309f68db-db7e-4936-aa59-1d2d3f39be00"))
+		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "C22") (unit 1))))
+	)
+	(wire (pts (xy 269.24 242.57) (xy 269.24 240.03)) (stroke (width 0) (type default)) (uuid "71795cb3-eec9-4e67-bf7e-fba11860a98a"))
+	(global_label "VBUS" (shape passive) (at 269.24 240.03 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9aeeef91-1ec8-48b1-8600-bb3fa1b5e20f"))
+	(wire (pts (xy 269.24 252.73) (xy 269.24 255.27)) (stroke (width 0) (type default)) (uuid "a7c211ba-1e79-44e0-8c8a-df0b5fbf140f"))
+	(global_label "GND" (shape passive) (at 269.24 255.27 270) (effects (font (size 1.27 1.27)) (justify left)) (uuid "02aced7f-9558-4c60-88e6-0d3f922777ad"))
+	(symbol (lib_id "rp2350-easyedapro:CapAcitance") (at 289.56 247.65 90) (unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "5dc8461c-a504-4f13-8561-f2d6bef47793")
+		(property "Reference" "C23" (at 293.37 246.38 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1uF" (at 293.37 248.92 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "rp2350:C0402" (at 289.56 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer Part" "CL05A105KO5NNNC" (at 289.56 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Samsung" (at 289.56 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier" "LCSC" (at 289.56 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier Part" "C29266" (at 289.56 247.65 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "08b05e44-56ef-451d-ad68-25b80152d9a9"))
+		(pin "2" (uuid "0dbeb4af-806b-46f5-a107-6f584f7c559b"))
+		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "C23") (unit 1))))
+	)
+	(wire (pts (xy 289.56 242.57) (xy 289.56 240.03)) (stroke (width 0) (type default)) (uuid "b13249c9-bf51-45d0-b75d-7f20ad60bd47"))
+	(global_label "5V_EXT" (shape passive) (at 289.56 240.03 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9c93ab50-8058-4e4c-86c1-a058d294fb7e"))
+	(wire (pts (xy 289.56 252.73) (xy 289.56 255.27)) (stroke (width 0) (type default)) (uuid "9abdf5e7-3419-4b37-b0a0-8ebc1918c34a"))
+	(global_label "GND" (shape passive) (at 289.56 255.27 270) (effects (font (size 1.27 1.27)) (justify left)) (uuid "32a3806b-a22e-445d-897a-248ac59ea5c8"))
+	(symbol (lib_id "power:PWR_FLAG") (at 199.39 48.26 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ecdbdd8f-b4f8-416b-a925-7f0c1279c822")
+		(property "Reference" "#FLG07" (at 199.39 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 199.39 44.45 0) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "2ac4dc06-86cb-403b-b950-faf447ce1a98")) (instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "#FLG07") (unit 1))))
+	)
+	(global_label "5V_EXT" (shape passive) (at 199.39 48.26 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "36c8d613-90c9-4687-ad41-5c14dd37f6ef"))
 )
