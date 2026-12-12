@@ -3,11 +3,11 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(property "Reference" "REF**"
+	(property "Reference" "USBC2"
 		(at -4.928 -3.2535 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "27214625-05e8-4c79-977f-22a9d1c1b56d")
+		(uuid "404dd99c-57c9-4a35-9566-ef0a7d3462be")
 		(effects
 			(font
 				(size 0.686 0.6285)
@@ -16,10 +16,10 @@
 			(justify left bottom)
 		)
 	)
-	(property "Value" "USB-C_SMD-TYPE-C-31-M-12_1"
+	(property "Value" "TYPE-C-31-M-12"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f73d3ac6-48f2-4cbd-9494-1505b0ca979a")
+		(uuid "a27532a7-afb7-4167-80e8-5782d0e0bb8e")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f086131a-bee1-4b3e-9085-0527d126ffc2")
+		(uuid "ce53d709-f024-4488-a72a-e1409b667c8b")
 		(effects
 			(font
 				(size 1 1)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c9c2e946-a8f1-4e77-bbe8-0157c8eedb16")
+		(uuid "eb5af861-fb2d-406c-af2f-d685e2174b2d")
 		(effects
 			(font
 				(size 1 1)
@@ -816,18 +816,18 @@
 		)
 	)
 	(pad "" np_thru_hole circle
-		(at -2.89 -1.2055)
+		(at -2.89 -1.2055 180)
 		(size 0.6 0.6)
 		(drill 0.6)
 		(layers "*.Cu" "*.Mask")
-		(uuid "b9009b20-27df-4819-b914-e89c50bd9514")
+		(uuid "a87ede85-d60e-4ed6-8b41-e93447af044c")
 	)
 	(pad "" np_thru_hole circle
-		(at 2.89 -1.2055)
+		(at 2.89 -1.2055 180)
 		(size 0.6 0.6)
 		(drill 0.6)
 		(layers "*.Cu" "*.Mask")
-		(uuid "5b37f468-c060-425f-a231-937f2c163910")
+		(uuid "71ef4825-33e9-45e3-b273-d736fae8ccb1")
 	)
 	(pad "1" thru_hole oval
 		(at 4.325 -1.7055)
