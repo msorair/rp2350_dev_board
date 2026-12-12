@@ -1,23 +1,25 @@
 (footprint "SW-SMD_L3.9-W3.0-P4.45"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 0 0)
+		(at -3.937 -1.016 270)
 		(layer "F.SilkS")
-		(uuid "32fae6bb-851b-4e8e-9a3e-ee5aec6928c8")
+		(hide yes)
+		(uuid "60a270a0-2516-4afe-b7a2-701557712e38")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.686 0.6285)
+				(thickness 0.1525)
 			)
+			(justify left bottom)
 		)
 	)
-	(property "Value" ""
+	(property "Value" "SW-SMD_L3.9-W3.0-P4.45"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "727922e1-4d9b-4c0e-913c-b1428d2c3401")
+		(uuid "2b6fbba5-de6d-4722-bfca-715840ce4270")
 		(effects
 			(font
 				(size 1 1)
@@ -25,11 +27,11 @@
 			)
 		)
 	)
-	(property "Datasheet" ""
+	(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200810/C720475_60D09DD6C54279ADDB2DC25100F1CC11.pdf"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5ad24dbb-4faa-4627-9290-846bf60e1beb")
+		(uuid "15cdb3ce-428b-4c22-9e02-b5d8e7dc5313")
 		(effects
 			(font
 				(size 1 1)
@@ -37,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "电路结构:单刀单掷;按钮形状:圆形按钮;作用力:160gf;安装方式:立贴;开关长度:4mm;开关宽度:3mm;开关高度:2mm;带支架:不带;触点电流:50mA;额定电压(DC):12V;绝缘电阻:100MΩ;机械寿命:10万次;"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7ca2552a-2fcb-4027-9f18-5ba4490ad739")
+		(uuid "66343b48-fe7e-4f12-b0b8-a59ab62505da")
 		(effects
 			(font
 				(size 1 1)
@@ -73,6 +75,80 @@
 			)
 		)
 	)
+	(property "Manufacturer Part" "TS-1088-AR02016"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9c17b715-8bda-40fd-ac0d-aa72cb27c5db")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "XUNPU(讯普)"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "40f1de1b-9306-4759-b522-407c9d3c6c5f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part" "C720477"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e7b5d59-911d-4ca4-a790-05ade2aa4b21")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier" "LCSC"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5237f207-27ba-46d2-9ed3-811e60d148d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part Name" "4*3*2mm 立贴 轻触开关"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63ffb983-d1d6-46f8-b378-1c9049c03cda")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 2.01 0.74) (xy 2.86 0.74) (xy 2.86 -0.74) (xy 2.01 -0.74) (xy 2.01 -1.525) (xy -2.01 -1.525)
+			(xy -2.01 -0.74) (xy -2.86 -0.74) (xy -2.86 0.74) (xy -2.01 0.74) (xy -2.01 1.525) (xy 2.01 1.525)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8d5b7e6f-2208-4d7d-8d36-bfa729f1905c")
+	)
 	(fp_line
 		(start -2.026 -1.541)
 		(end -2.026 -0.883)
@@ -80,8 +156,8 @@
 			(width 0.1525)
 			(type default)
 		)
-		(layer "F.SilkS")
-		(uuid "92dc4a16-3023-4802-8f46-a677cd9fa109")
+		(layer "F.Fab")
+		(uuid "bf3fede9-4600-494b-990e-5bb1dca653cd")
 	)
 	(fp_line
 		(start -2.026 1.541)
@@ -90,8 +166,48 @@
 			(width 0.1525)
 			(type default)
 		)
-		(layer "F.SilkS")
-		(uuid "d53864c4-09fa-45b4-8194-23e4b4e4c4dd")
+		(layer "F.Fab")
+		(uuid "a57c93e5-9df0-4843-8ee2-603223a914d1")
+	)
+	(fp_line
+		(start -1.95 -1.465)
+		(end 1.95 -1.465)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d798eaea-8e2a-4d78-b7ae-2765b7aa38e7")
+	)
+	(fp_line
+		(start -1.95 1.465)
+		(end -1.95 -1.465)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "b6e4cf26-a43d-49bc-a96c-e253227f0e7f")
+	)
+	(fp_line
+		(start 1.95 -1.465)
+		(end 1.95 1.465)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f07cf5ea-4bda-435b-84ff-79ca4a2a123a")
+	)
+	(fp_line
+		(start 1.95 1.465)
+		(end -1.95 1.465)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d33d4103-884c-492e-94f3-ec8057847052")
 	)
 	(fp_line
 		(start 2.026 -1.541)
@@ -100,8 +216,8 @@
 			(width 0.1525)
 			(type default)
 		)
-		(layer "F.SilkS")
-		(uuid "a8089acb-6b68-43fa-bd87-d10e92b38825")
+		(layer "F.Fab")
+		(uuid "2693431d-4d96-4415-a295-2a504d7fffc3")
 	)
 	(fp_line
 		(start 2.026 1.541)
@@ -110,8 +226,8 @@
 			(width 0.1525)
 			(type default)
 		)
-		(layer "F.SilkS")
-		(uuid "045aad03-6f6f-476b-97a4-1265fafba781")
+		(layer "F.Fab")
+		(uuid "a395a826-7e70-4017-a2ce-955a5367e16c")
 	)
 	(fp_circle
 		(center 0 0)
@@ -121,8 +237,8 @@
 			(type default)
 		)
 		(fill no)
-		(layer "F.SilkS")
-		(uuid "158fef69-63fe-4a25-9c21-3cb57698c283")
+		(layer "F.Fab")
+		(uuid "9f22bca4-7306-4aa6-98c1-6421f3e3a2e8")
 	)
 	(fp_poly
 		(pts
@@ -133,8 +249,8 @@
 			(type default)
 		)
 		(fill yes)
-		(layer "F.SilkS")
-		(uuid "2b76b857-1875-4b0b-a05a-d719521a1cf5")
+		(layer "F.Fab")
+		(uuid "89e968b4-52b1-432a-9ff8-3ff2d01fb957")
 	)
 	(fp_poly
 		(pts
@@ -145,59 +261,8 @@
 			(type default)
 		)
 		(fill yes)
-		(layer "F.SilkS")
-		(uuid "a45f2330-6e4d-43b3-b8f9-b79303aa4f9d")
-	)
-	(fp_rect
-		(start -3.05 -1.770433)
-		(end 3.05 1.7405)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(fill no)
-		(layer "F.CrtYd")
-		(uuid "0e99f369-11db-4d19-a64a-2d28a0a1a525")
-	)
-	(fp_line
-		(start -1.95 -1.465)
-		(end 1.95 -1.465)
-		(stroke
-			(width 0.051)
-			(type default)
-		)
 		(layer "F.Fab")
-		(uuid "2fb6ec2b-da40-4ce6-a2ab-74c06b6f7c7e")
-	)
-	(fp_line
-		(start -1.95 1.465)
-		(end -1.95 -1.465)
-		(stroke
-			(width 0.051)
-			(type default)
-		)
-		(layer "F.Fab")
-		(uuid "ab0afefa-474d-40cb-8410-70ac35b06228")
-	)
-	(fp_line
-		(start 1.95 -1.465)
-		(end 1.95 1.465)
-		(stroke
-			(width 0.051)
-			(type default)
-		)
-		(layer "F.Fab")
-		(uuid "b1f9fb79-02aa-44cb-be8e-e47394a31be7")
-	)
-	(fp_line
-		(start 1.95 1.465)
-		(end -1.95 1.465)
-		(stroke
-			(width 0.051)
-			(type default)
-		)
-		(layer "F.Fab")
-		(uuid "eccdb058-2e90-4283-a181-dde6691baf35")
+		(uuid "a7b49531-6174-4197-a856-1c7bef4987fe")
 	)
 	(fp_poly
 		(pts
@@ -210,7 +275,7 @@
 		)
 		(fill yes)
 		(layer "F.Fab")
-		(uuid "113149f6-6e3a-4620-a0ab-42354336df35")
+		(uuid "5b08ae4a-4484-4c80-a4d1-22b81c8fe1fc")
 	)
 	(fp_poly
 		(pts
@@ -222,7 +287,7 @@
 		)
 		(fill yes)
 		(layer "User.1")
-		(uuid "d96deb13-8dce-44d6-b87c-6fe804868268")
+		(uuid "d465b242-6b7c-4041-b53a-50d1b5f65370")
 	)
 	(fp_poly
 		(pts
@@ -234,12 +299,12 @@
 		)
 		(fill yes)
 		(layer "User.1")
-		(uuid "ca640f42-53fb-4b02-8760-1a0edfc8227a")
+		(uuid "8901dd53-0517-4192-9e7b-b9383fc3912a")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "18f29470-49e1-4a41-a7c5-b08ac3487810")
+		(uuid "f0297d88-4c87-4b64-b4b7-b266f0e5d2b0")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -251,24 +316,13 @@
 		(at -2.185 0)
 		(size 1.23 1.36)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "e675ffd4-555f-4d5e-9527-85f45f9633bd")
+		(uuid "e5ec2c5e-0cdd-4cd6-8f2c-c44f0d0d5965")
 	)
 	(pad "2" smd rect
 		(at 2.185 0)
 		(size 1.23 1.36)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "90dd019f-dc78-4188-b720-0b9550fcad61")
+		(uuid "b2b7d2e4-5dfe-40b6-b525-031b65967afd")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/SW-SMD_L3.9-W2.9-H2.0-LS4.8.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
-	)
 )

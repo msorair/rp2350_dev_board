@@ -5,7 +5,7 @@
 	(uuid "f2ba56c5-3c9c-4452-9093-aae16d52698f")
 	(paper "User" 420.624 297.434)
 	(lib_symbols
-		(symbol "Ground-GND_1"
+		(symbol "rp2350-easyedapro:1V1"
 			(power)
 			(pin_numbers
 				(hide yes)
@@ -25,12 +25,13 @@
 					(hide yes)
 				)
 			)
-			(property "Value" "GND"
-				(at 0 -6.35 0)
+			(property "Value" ""
+				(at 0 2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
 			(property "Footprint" "rp2350-easyedapro:"
@@ -60,13 +61,13 @@
 					(hide yes)
 				)
 			)
-			(symbol "Ground-GND_1_1_0"
+			(symbol "1V1_1_0"
 				(polyline
 					(pts
-						(xy -2.54 -2.54) (xy 2.54 -2.54)
+						(xy -1.27 2.54) (xy 1.27 2.54)
 					)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -75,34 +76,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -3.302) (xy 1.778 -3.302)
+						(xy 0 2.54) (xy 0 1.27)
 					)
 					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -4.064) (xy 1.016 -4.064)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 -4.826) (xy 0.254 -4.826)
-					)
-					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -110,9 +87,9 @@
 					)
 				)
 				(pin power_in line
-					(at 0 0 270)
-					(length 2.54)
-					(name "GND"
+					(at 0 0 90)
+					(length 1.27)
+					(name "1V1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -128,116 +105,91 @@
 					)
 				)
 			)
-			(embedded_fonts no)
 		)
-		(symbol "Ground-GND_2"
-			(power)
+		(symbol "power:PWR_FLAG"
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -6.35 0)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "rp2350-easyedapro:"
-				(at 0 0 0)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Special symbol for telling ERC where power comes from"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(symbol "Ground-GND_2_1_0"
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 				)
-				(polyline
-					(pts
-						(xy -1.778 -3.302) (xy 1.778 -3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -4.064) (xy 1.016 -4.064)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 -4.826) (xy 0.254 -4.826)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 270)
-					(length 2.54)
-					(name "GND"
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -247,122 +199,462 @@
 					(number "1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 			)
-			(embedded_fonts no)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
 		)
-		(symbol "Ground-GND_3"
-			(power)
+		(symbol "rp2350-easyedapro:BAT54C"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0.635 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BAT54C"
+				(at -6.35 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "rp2350:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+				(at 1.905 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.diodes.com/_files/datasheets/ds11005.pdf"
+				(at -2.032 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "dual schottky barrier diode, common cathode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "schottky diode common cathode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BAT54C_0_1"
+				(polyline
+					(pts
+						(xy -3.175 -1.27) (xy -3.175 1.27) (xy -1.27 0) (xy -3.175 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 1.27) (xy -1.905 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0) (xy 1.905 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.905 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -0.635 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.27) (xy -0.635 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.27) (xy 0.635 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.905 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.27) (xy 1.905 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -1.27) (xy 3.175 1.27) (xy 1.27 0) (xy 3.175 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BAT54C_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:GND"
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
-				(at 0 0 0)
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "GND"
-				(at 0 -6.35 0)
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "rp2350-easyedapro:"
+			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(symbol "Ground-GND_3_1_0"
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy -2.54 -2.54) (xy 2.54 -2.54)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
-						(width 0.254)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -1.778 -3.302) (xy 1.778 -3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -4.064) (xy 1.016 -4.064)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 -4.826) (xy 0.254 -4.826)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "GND_1_1"
 				(pin power_in line
 					(at 0 0 270)
-					(length 2.54)
-					(name "GND"
+					(length 0)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -372,139 +664,17 @@
 					(number "1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Ground-GND_4"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "rp2350-easyedapro:"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Ground-GND_4_1_0"
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -3.302) (xy 1.778 -3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -4.064) (xy 1.016 -4.064)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 -4.826) (xy 0.254 -4.826)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 270)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
 				)
 			)
 			(embedded_fonts no)
 		)
+
+
+
 		(symbol "rp2350-easyedapro:0603White light_C2290"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -670,7 +840,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 -1.27 0)
 					(length 3.81)
 					(name "K"
@@ -688,7 +858,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 -1.27 180)
 					(length 3.81)
 					(name "A"
@@ -788,7 +958,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 3.81 0)
 					(length 2.54)
 					(name "1"
@@ -806,7 +976,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 1.27 0)
 					(length 2.54)
 					(name "2"
@@ -824,7 +994,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at -5.08 -1.27 0)
 					(length 2.54)
 					(name "3"
@@ -842,7 +1012,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 -3.81 0)
 					(length 2.54)
 					(name "4"
@@ -1070,7 +1240,7 @@
 						(type none)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -1088,7 +1258,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -1251,7 +1421,7 @@
 						(type none)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
 					(name "1"
@@ -1269,7 +1439,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
 					(name "2"
@@ -1387,7 +1557,7 @@
 						(type none)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -1405,7 +1575,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -1568,7 +1738,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 1.016)
 					(name "1"
@@ -1586,7 +1756,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 1.016)
 					(name "2"
@@ -1607,132 +1777,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "rp2350-easyedapro:Ground-GND"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" ""
-				(at 0 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "rp2350-easyedapro:"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "Ground-GND_1_0"
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -3.302) (xy 1.778 -3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -4.064) (xy 1.016 -4.064)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 -4.826) (xy 0.254 -4.826)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 270)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+
 		(symbol "rp2350-easyedapro:KT-0603R"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1898,7 +1943,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 3.81)
 					(name "K"
@@ -1916,7 +1961,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 3.81)
 					(name "A"
@@ -2041,7 +2086,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 11.43 0)
 					(length 2.54)
 					(name "1"
@@ -2059,7 +2104,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 8.89 0)
 					(length 2.54)
 					(name "3"
@@ -2077,7 +2122,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 6.35 0)
 					(length 2.54)
 					(name "5"
@@ -2095,7 +2140,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 3.81 0)
 					(length 2.54)
 					(name "7"
@@ -2113,7 +2158,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 1.27 0)
 					(length 2.54)
 					(name "9"
@@ -2131,7 +2176,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -1.27 0)
 					(length 2.54)
 					(name "11"
@@ -2149,7 +2194,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -3.81 0)
 					(length 2.54)
 					(name "13"
@@ -2167,7 +2212,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -6.35 0)
 					(length 2.54)
 					(name "15"
@@ -2185,7 +2230,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -8.89 0)
 					(length 2.54)
 					(name "17"
@@ -2203,7 +2248,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -11.43 0)
 					(length 2.54)
 					(name "19"
@@ -2221,7 +2266,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 11.43 180)
 					(length 2.54)
 					(name "2"
@@ -2239,7 +2284,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 8.89 180)
 					(length 2.54)
 					(name "4"
@@ -2257,7 +2302,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 6.35 180)
 					(length 2.54)
 					(name "6"
@@ -2275,7 +2320,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 3.81 180)
 					(length 2.54)
 					(name "8"
@@ -2293,7 +2338,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 1.27 180)
 					(length 2.54)
 					(name "10"
@@ -2311,7 +2356,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 -1.27 180)
 					(length 2.54)
 					(name "12"
@@ -2329,7 +2374,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 -3.81 180)
 					(length 2.54)
 					(name "14"
@@ -2347,7 +2392,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 -6.35 180)
 					(length 2.54)
 					(name "16"
@@ -2365,7 +2410,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 -8.89 180)
 					(length 2.54)
 					(name "18"
@@ -2383,7 +2428,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 -11.43 180)
 					(length 2.54)
 					(name "20"
@@ -2574,7 +2619,7 @@
 						(justify left bottom)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at -5.08 -12.7 0)
 					(length 5.08)
 					(name "VREG_AVDD"
@@ -2592,7 +2637,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at -5.08 -15.24 0)
 					(length 5.08)
 					(name "VREG_VIN"
@@ -2610,7 +2655,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -5.08 -17.78 0)
 					(length 5.08)
 					(name "VREG_FB"
@@ -2628,7 +2673,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_out line
 					(at -5.08 -20.32 0)
 					(length 5.08)
 					(name "VREG_LX"
@@ -2646,7 +2691,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at -5.08 -22.86 0)
 					(length 5.08)
 					(name "VREG_PGND"
@@ -2664,7 +2709,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at -5.08 -33.02 0)
 					(length 5.08)
 					(name "QSPI_SS"
@@ -2682,7 +2727,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -5.08 -38.1 0)
 					(length 5.08)
 					(name "QSPI_SD0"
@@ -2700,7 +2745,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -5.08 -40.64 0)
 					(length 5.08)
 					(name "QSPI_SD1"
@@ -2718,7 +2763,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -5.08 -43.18 0)
 					(length 5.08)
 					(name "QSPI_SD2"
@@ -2736,7 +2781,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -5.08 -45.72 0)
 					(length 5.08)
 					(name "QSPI_SD3"
@@ -2754,7 +2799,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at -5.08 -50.8 0)
 					(length 5.08)
 					(name "QSPI_SCLK"
@@ -2790,7 +2835,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at -5.08 -68.58 0)
 					(length 5.08)
 					(name "XOUT"
@@ -2844,7 +2889,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -5.08 -93.98 0)
 					(length 5.08)
 					(name "SWD"
@@ -2862,7 +2907,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 10.16 5.08 270)
 					(length 5.08)
 					(name "DVDD"
@@ -2880,7 +2925,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 12.7 5.08 270)
 					(length 5.08)
 					(name "DVDD"
@@ -2898,7 +2943,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 15.24 5.08 270)
 					(length 5.08)
 					(name "DVDD"
@@ -2916,7 +2961,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 22.86 5.08 270)
 					(length 5.08)
 					(name "QSPI_IOVDD"
@@ -2934,7 +2979,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 30.48 5.08 270)
 					(length 5.08)
 					(name "IOVDD"
@@ -2952,7 +2997,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 33.02 5.08 270)
 					(length 5.08)
 					(name "IOVDD"
@@ -2970,7 +3015,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 33.02 -106.68 90)
 					(length 5.08)
 					(name "GND"
@@ -2988,7 +3033,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 35.56 5.08 270)
 					(length 5.08)
 					(name "IOVDD"
@@ -3006,7 +3051,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 38.1 5.08 270)
 					(length 5.08)
 					(name "IOVDD"
@@ -3024,7 +3069,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 40.64 5.08 270)
 					(length 5.08)
 					(name "IOVDD"
@@ -3042,7 +3087,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 43.18 5.08 270)
 					(length 5.08)
 					(name "IOVDD"
@@ -3060,7 +3105,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 48.26 5.08 270)
 					(length 5.08)
 					(name "USB_OTP_VDD"
@@ -3078,7 +3123,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 53.34 5.08 270)
 					(length 5.08)
 					(name "ADC_AVDD"
@@ -3096,7 +3141,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -5.08 180)
 					(length 5.08)
 					(name "USB_DP"
@@ -3114,7 +3159,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -7.62 180)
 					(length 5.08)
 					(name "USB_DM"
@@ -3132,7 +3177,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -17.78 180)
 					(length 5.08)
 					(name "GPIO0"
@@ -3150,7 +3195,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -20.32 180)
 					(length 5.08)
 					(name "GPIO1"
@@ -3168,7 +3213,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -22.86 180)
 					(length 5.08)
 					(name "GPIO2"
@@ -3186,7 +3231,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -25.4 180)
 					(length 5.08)
 					(name "GPIO3"
@@ -3204,7 +3249,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -27.94 180)
 					(length 5.08)
 					(name "GPIO4"
@@ -3222,7 +3267,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -30.48 180)
 					(length 5.08)
 					(name "GPIO5"
@@ -3240,7 +3285,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -33.02 180)
 					(length 5.08)
 					(name "GPIO6"
@@ -3258,7 +3303,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -35.56 180)
 					(length 5.08)
 					(name "GPIO7"
@@ -3276,7 +3321,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -38.1 180)
 					(length 5.08)
 					(name "GPIO8"
@@ -3294,7 +3339,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -40.64 180)
 					(length 5.08)
 					(name "GPIO9"
@@ -3312,7 +3357,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -43.18 180)
 					(length 5.08)
 					(name "GPIO10"
@@ -3330,7 +3375,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -45.72 180)
 					(length 5.08)
 					(name "GPIO11"
@@ -3348,7 +3393,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -48.26 180)
 					(length 5.08)
 					(name "GPIO12"
@@ -3366,7 +3411,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -50.8 180)
 					(length 5.08)
 					(name "GPIO13"
@@ -3384,7 +3429,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -53.34 180)
 					(length 5.08)
 					(name "GPIO14"
@@ -3402,7 +3447,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -55.88 180)
 					(length 5.08)
 					(name "GPIO15"
@@ -3420,7 +3465,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -58.42 180)
 					(length 5.08)
 					(name "GPIO16"
@@ -3438,7 +3483,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -60.96 180)
 					(length 5.08)
 					(name "GPIO17"
@@ -3456,7 +3501,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -63.5 180)
 					(length 5.08)
 					(name "GPIO18"
@@ -3474,7 +3519,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -66.04 180)
 					(length 5.08)
 					(name "GPIO19"
@@ -3492,7 +3537,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -68.58 180)
 					(length 5.08)
 					(name "GPIO20"
@@ -3510,7 +3555,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -71.12 180)
 					(length 5.08)
 					(name "GPIO21"
@@ -3528,7 +3573,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -73.66 180)
 					(length 5.08)
 					(name "GPIO22"
@@ -3546,7 +3591,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -76.2 180)
 					(length 5.08)
 					(name "GPIO23"
@@ -3564,7 +3609,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -78.74 180)
 					(length 5.08)
 					(name "GPIO24"
@@ -3582,7 +3627,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -81.28 180)
 					(length 5.08)
 					(name "GPIO25"
@@ -3600,7 +3645,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -86.36 180)
 					(length 5.08)
 					(name "GPIO26_ADC0"
@@ -3618,7 +3663,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -88.9 180)
 					(length 5.08)
 					(name "GPIO27_ADC1"
@@ -3636,7 +3681,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -91.44 180)
 					(length 5.08)
 					(name "GPIO28_ADC2"
@@ -3654,7 +3699,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 73.66 -93.98 180)
 					(length 5.08)
 					(name "GPIO29_ADC3"
@@ -5518,7 +5563,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 0 0)
 					(length 2.54)
 					(name "1"
@@ -5536,7 +5581,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 0 180)
 					(length 2.54)
 					(name "2"
@@ -5661,7 +5706,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 13.97 0)
 					(length 2.54)
 					(name "GND"
@@ -5679,7 +5724,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 11.43 0)
 					(length 2.54)
 					(name "VBUS"
@@ -5697,7 +5742,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 8.89 0)
 					(length 2.54)
 					(name "SBU2"
@@ -5715,7 +5760,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 6.35 0)
 					(length 2.54)
 					(name "CC1"
@@ -5733,7 +5778,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 3.81 0)
 					(length 2.54)
 					(name "DN2"
@@ -5751,7 +5796,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 1.27 0)
 					(length 2.54)
 					(name "DP1"
@@ -5769,7 +5814,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 -1.27 0)
 					(length 2.54)
 					(name "DN1"
@@ -5787,7 +5832,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 -3.81 0)
 					(length 2.54)
 					(name "DP2"
@@ -5805,7 +5850,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 -6.35 0)
 					(length 2.54)
 					(name "SBU1"
@@ -5823,7 +5868,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 -8.89 0)
 					(length 2.54)
 					(name "CC2"
@@ -5841,7 +5886,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 -11.43 0)
 					(length 2.54)
 					(name "VBUS"
@@ -5859,7 +5904,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 -13.97 0)
 					(length 2.54)
 					(name "GND"
@@ -5877,7 +5922,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 8.89 -6.35 180)
 					(length 2.54)
 					(name "EH"
@@ -5895,7 +5940,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 8.89 -8.89 180)
 					(length 2.54)
 					(name "EH"
@@ -5913,7 +5958,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 8.89 -11.43 180)
 					(length 2.54)
 					(name "EH"
@@ -5931,7 +5976,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 8.89 -13.97 180)
 					(length 2.54)
 					(name "EH"
@@ -6056,7 +6101,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -12.7 3.81 0)
 					(length 2.54)
 					(name "CS#"
@@ -6074,7 +6119,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -12.7 1.27 0)
 					(length 2.54)
 					(name "DO"
@@ -6092,7 +6137,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -12.7 -1.27 0)
 					(length 2.54)
 					(name "IO2"
@@ -6110,7 +6155,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -12.7 -3.81 0)
 					(length 2.54)
 					(name "GND"
@@ -6128,7 +6173,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 12.7 3.81 180)
 					(length 2.54)
 					(name "VCC"
@@ -6146,7 +6191,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 12.7 1.27 180)
 					(length 2.54)
 					(name "IO3"
@@ -6164,7 +6209,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 12.7 -1.27 180)
 					(length 2.54)
 					(name "CLK"
@@ -6182,7 +6227,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 12.7 -3.81 180)
 					(length 2.54)
 					(name "DI"
@@ -6417,7 +6462,7 @@
 						(type none)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -7.62 2.54 0)
 					(length 2.54)
 					(name "GND"
@@ -6435,7 +6480,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -7.62 -2.54 0)
 					(length 2.54)
 					(name "OSC1"
@@ -6453,7 +6498,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 7.62 2.54 180)
 					(length 2.54)
 					(name "OSC2"
@@ -6471,7 +6516,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 7.62 -2.54 180)
 					(length 2.54)
 					(name "GND"
@@ -6596,7 +6641,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -10.16 0 0)
 					(length 5.08)
 					(name "Vin"
@@ -6614,7 +6659,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_out line
 					(at 10.16 5.08 180)
 					(length 5.08)
 					(name "Vout"
@@ -6632,7 +6677,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 10.16 -5.08 180)
 					(length 5.08)
 					(name "GND"
@@ -6713,7 +6758,7 @@
 						(type none)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -6731,7 +6776,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -7207,16 +7252,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 167.64) (xy 237.49 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "016d7143-68db-42d5-8b30-7c0f4448fcbf")
-	)
-	(wire
-		(pts
 			(xy 246.38 88.9) (xy 257.81 88.9)
 		)
 		(stroke
@@ -7397,7 +7432,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 213.36) (xy 237.49 213.36)
+			(xy 224.79 213.36) (xy 232.41 213.36)
 		)
 		(stroke
 			(width 0)
@@ -7447,16 +7482,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 180.34) (xy 237.49 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "243c8c11-cfef-4be4-997d-0e97f972c828")
-	)
-	(wire
-		(pts
 			(xy 111.76 134.62) (xy 121.92 134.62)
 		)
 		(stroke
@@ -7474,16 +7499,6 @@
 			(type default)
 		)
 		(uuid "26bd1dd4-031d-44be-8e6e-67dfedd83dac")
-	)
-	(wire
-		(pts
-			(xy 224.79 175.26) (xy 237.49 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29d1a55a-1ae0-4d2e-8525-b0b33c5b2a02")
 	)
 	(wire
 		(pts
@@ -7637,16 +7652,6 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 54.61) (xy 356.87 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39213a83-5e00-46d8-aa86-f4597604d973")
-	)
-	(wire
-		(pts
 			(xy 336.55 55.88) (xy 328.93 55.88)
 		)
 		(stroke
@@ -7677,7 +7682,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 142.24) (xy 237.49 142.24)
+			(xy 224.79 142.24) (xy 232.41 142.24)
 		)
 		(stroke
 			(width 0)
@@ -7707,16 +7712,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 200.66) (xy 237.49 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40ad5291-a788-45a0-993c-c548285c1cf8")
-	)
-	(wire
-		(pts
 			(xy 228.6 33.02) (xy 236.22 33.02)
 		)
 		(stroke
@@ -7727,7 +7722,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 179.07) (xy 372.11 179.07)
+			(xy 364.49 179.07) (xy 367.03 179.07)
 		)
 		(stroke
 			(width 0)
@@ -7827,7 +7822,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 147.32) (xy 237.49 147.32)
+			(xy 224.79 147.32) (xy 232.41 147.32)
 		)
 		(stroke
 			(width 0)
@@ -7857,7 +7852,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 154.94) (xy 237.49 154.94)
+			(xy 224.79 154.94) (xy 232.41 154.94)
 		)
 		(stroke
 			(width 0)
@@ -7897,7 +7892,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 181.61) (xy 372.11 181.61)
+			(xy 364.49 181.61) (xy 367.03 181.61)
 		)
 		(stroke
 			(width 0)
@@ -7907,7 +7902,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 173.99) (xy 372.11 173.99)
+			(xy 364.49 173.99) (xy 367.03 173.99)
 		)
 		(stroke
 			(width 0)
@@ -7944,16 +7939,6 @@
 			(type default)
 		)
 		(uuid "5441d468-6c1b-48de-97f5-c089c717a2a5")
-	)
-	(wire
-		(pts
-			(xy 224.79 182.88) (xy 237.49 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5446b531-2f34-444f-9031-e31a9dc545bc")
 	)
 	(wire
 		(pts
@@ -8047,16 +8032,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 185.42) (xy 237.49 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ba01d9f-a70a-4bf5-b978-03f3ebfd151c")
-	)
-	(wire
-		(pts
 			(xy 146.05 123.19) (xy 137.16 123.19)
 		)
 		(stroke
@@ -8074,16 +8049,6 @@
 			(type default)
 		)
 		(uuid "60c6605b-cb9d-4c83-b76b-e585e372198f")
-	)
-	(wire
-		(pts
-			(xy 224.79 177.8) (xy 237.49 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6182e1b3-276c-470f-81f4-1fa38fbd1190")
 	)
 	(wire
 		(pts
@@ -8114,16 +8079,6 @@
 			(type default)
 		)
 		(uuid "66b6265c-0aff-439e-bcc7-028ed0b451dc")
-	)
-	(wire
-		(pts
-			(xy 224.79 162.56) (xy 237.49 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66be8389-06c8-4fa2-addf-1123c4311b65")
 	)
 	(wire
 		(pts
@@ -8177,16 +8132,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 172.72) (xy 237.49 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70885219-e382-40db-b043-7fa968fa0941")
-	)
-	(wire
-		(pts
 			(xy 43.18 40.64) (xy 33.02 40.64)
 		)
 		(stroke
@@ -8217,7 +8162,7 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 189.23) (xy 364.49 189.23)
+			(xy 367.03 189.23) (xy 364.49 189.23)
 		)
 		(stroke
 			(width 0)
@@ -8237,7 +8182,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 144.78) (xy 237.49 144.78)
+			(xy 224.79 144.78) (xy 232.41 144.78)
 		)
 		(stroke
 			(width 0)
@@ -8267,17 +8212,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 55.88) (xy 346.71 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7906b6a9-4e56-4d2e-84cd-42ac6fb9e4b3")
-	)
-	(wire
-		(pts
-			(xy 224.79 210.82) (xy 237.49 210.82)
+			(xy 224.79 210.82) (xy 232.41 210.82)
 		)
 		(stroke
 			(width 0)
@@ -8287,7 +8222,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 132.08) (xy 246.38 132.08)
+			(xy 238.76 132.08) (xy 241.3 132.08)
 		)
 		(stroke
 			(width 0)
@@ -8367,16 +8302,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 165.1) (xy 237.49 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "877ec3b4-7c69-445f-a754-14f3b34a76f8")
-	)
-	(wire
-		(pts
 			(xy 59.69 101.6) (xy 63.5 101.6)
 		)
 		(stroke
@@ -8387,7 +8312,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 186.69) (xy 372.11 186.69)
+			(xy 364.49 186.69) (xy 367.03 186.69)
 		)
 		(stroke
 			(width 0)
@@ -8427,16 +8352,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 170.18) (xy 237.49 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92d7bf14-25c5-4475-9c1b-214d6add7642")
-	)
-	(wire
-		(pts
 			(xy 40.64 106.68) (xy 44.45 106.68)
 		)
 		(stroke
@@ -8447,7 +8362,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 41.91) (xy 88.9 41.91)
+			(xy 81.28 41.91) (xy 83.82 41.91)
 		)
 		(stroke
 			(width 0)
@@ -8497,23 +8412,13 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 149.86) (xy 237.49 149.86)
+			(xy 224.79 149.86) (xy 232.41 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "98d589a7-bba4-489d-96cc-55984cd97bf1")
-	)
-	(wire
-		(pts
-			(xy 224.79 203.2) (xy 237.49 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9aeb60b1-e629-4d62-b02c-526e97e4afc8")
 	)
 	(wire
 		(pts
@@ -8527,7 +8432,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 157.48) (xy 237.49 157.48)
+			(xy 224.79 157.48) (xy 232.41 157.48)
 		)
 		(stroke
 			(width 0)
@@ -8547,17 +8452,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 193.04) (xy 237.49 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1026cb9-498b-4259-9684-22887e604601")
-	)
-	(wire
-		(pts
-			(xy 81.28 46.99) (xy 88.9 46.99)
+			(xy 81.28 46.99) (xy 83.82 46.99)
 		)
 		(stroke
 			(width 0)
@@ -8567,23 +8462,13 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 171.45) (xy 372.11 171.45)
+			(xy 364.49 171.45) (xy 367.03 171.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a28e2894-3631-4b80-9104-50aaaf1f7f81")
-	)
-	(wire
-		(pts
-			(xy 224.79 190.5) (xy 237.49 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3c9b617-e5ea-4cac-abe4-bc00e716427e")
 	)
 	(wire
 		(pts
@@ -8657,7 +8542,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 205.74) (xy 237.49 205.74)
+			(xy 224.79 205.74) (xy 232.41 205.74)
 		)
 		(stroke
 			(width 0)
@@ -8697,7 +8582,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 166.37) (xy 372.11 166.37)
+			(xy 364.49 166.37) (xy 367.03 166.37)
 		)
 		(stroke
 			(width 0)
@@ -8727,7 +8612,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 160.02) (xy 237.49 160.02)
+			(xy 224.79 160.02) (xy 232.41 160.02)
 		)
 		(stroke
 			(width 0)
@@ -8807,7 +8692,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 198.12) (xy 237.49 198.12)
+			(xy 224.79 198.12) (xy 232.41 198.12)
 		)
 		(stroke
 			(width 0)
@@ -8837,7 +8722,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 176.53) (xy 372.11 176.53)
+			(xy 364.49 176.53) (xy 367.03 176.53)
 		)
 		(stroke
 			(width 0)
@@ -8867,7 +8752,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 124.46) (xy 246.38 124.46)
+			(xy 238.76 124.46) (xy 241.3 124.46)
 		)
 		(stroke
 			(width 0)
@@ -8937,7 +8822,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 182.88) (xy 66.04 182.88)
+			(xy 68.58 182.88) (xy 66.04 182.88)
 		)
 		(stroke
 			(width 0)
@@ -8977,7 +8862,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 152.4) (xy 237.49 152.4)
+			(xy 224.79 152.4) (xy 232.41 152.4)
 		)
 		(stroke
 			(width 0)
@@ -8997,7 +8882,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 215.9) (xy 237.49 215.9)
+			(xy 224.79 215.9) (xy 232.41 215.9)
 		)
 		(stroke
 			(width 0)
@@ -9057,7 +8942,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 184.15) (xy 372.11 184.15)
+			(xy 364.49 184.15) (xy 367.03 184.15)
 		)
 		(stroke
 			(width 0)
@@ -9067,7 +8952,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 44.45) (xy 88.9 44.45)
+			(xy 81.28 44.45) (xy 83.82 44.45)
 		)
 		(stroke
 			(width 0)
@@ -9127,16 +9012,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 218.44) (xy 237.49 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e445faa1-8f63-4006-835f-a5c06c94259c")
-	)
-	(wire
-		(pts
 			(xy 269.24 99.06) (xy 280.67 99.06)
 		)
 		(stroke
@@ -9167,17 +9042,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 187.96) (xy 237.49 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea0608f0-7cd8-416a-8bf0-52b178dc4087")
-	)
-	(wire
-		(pts
-			(xy 364.49 168.91) (xy 372.11 168.91)
+			(xy 364.49 168.91) (xy 367.03 168.91)
 		)
 		(stroke
 			(width 0)
@@ -9217,16 +9082,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 195.58) (xy 237.49 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3132068-49ae-4903-bc46-139381d817f6")
-	)
-	(wire
-		(pts
 			(xy 146.05 167.64) (xy 133.35 167.64)
 		)
 		(stroke
@@ -9257,7 +9112,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 173.99) (xy 66.04 173.99)
+			(xy 68.58 173.99) (xy 66.04 173.99)
 		)
 		(stroke
 			(width 0)
@@ -9355,7 +9210,8 @@
 		)
 		(uuid "ff701927-9b5d-46d3-834f-57c9d0851899")
 	)
-	(label "GND"
+	(global_label "GND"
+		(shape passive)
 		(at 347.98 210.82 90)
 		(effects
 			(font
@@ -9395,17 +9251,8 @@
 		)
 		(uuid "03fc63f1-f310-4ab2-84f3-6a3297281edf")
 	)
-	(label "GPIO20"
-		(at 232.41 193.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0b17c42c-136b-428e-a96b-f9a8be134dea")
-	)
-	(label "GND"
+	(global_label "GND"
+		(shape passive)
 		(at 314.96 171.45 0)
 		(effects
 			(font
@@ -9424,26 +9271,6 @@
 			(justify left bottom)
 		)
 		(uuid "0f6bcb13-4aa7-4ebb-ab95-60bf88e22748")
-	)
-	(label "GPIO9"
-		(at 232.41 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1211c9e4-8291-419e-9b26-1aa2100f86b8")
-	)
-	(label "GPIO14"
-		(at 232.41 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "19e4d2e8-f1f2-4d90-a681-3d079385f7d7")
 	)
 	(label "QSPI_SD2"
 		(at 20.32 44.45 0)
@@ -9485,7 +9312,8 @@
 		)
 		(uuid "22a5f9a6-3dff-4b8e-b47e-b2b4823ed5fa")
 	)
-	(label "GND"
+	(global_label "GND"
+		(shape passive)
 		(at 367.03 171.45 0)
 		(effects
 			(font
@@ -9545,26 +9373,6 @@
 		)
 		(uuid "35936379-7120-4c15-a28a-26a11bff18b0")
 	)
-	(label "GPIO24"
-		(at 232.41 203.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "36b3c156-4fe8-4ed7-8b87-4365c3d34758")
-	)
-	(label "GPIO12"
-		(at 232.41 172.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "38ea3307-c7e7-4cde-aa8a-02cd42e1a7de")
-	)
 	(label "GPIO28"
 		(at 232.41 215.9 0)
 		(effects
@@ -9575,7 +9383,8 @@
 		)
 		(uuid "39725695-c257-4879-9e4a-6295a481f543")
 	)
-	(label "GND"
+	(global_label "GND"
+		(shape passive)
 		(at 314.96 189.23 0)
 		(effects
 			(font
@@ -9604,16 +9413,6 @@
 			(justify left bottom)
 		)
 		(uuid "3b3833d6-d705-4d15-ba74-bfc434c39dfb")
-	)
-	(label "GPIO10"
-		(at 232.41 167.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3ed9ab0b-ec8b-47a3-a76d-89385fb21d93")
 	)
 	(label "USB_D-"
 		(at 241.3 132.08 0)
@@ -9655,16 +9454,6 @@
 		)
 		(uuid "487df3e3-423b-4f40-865f-2637c8550cf0")
 	)
-	(label "GPIO19"
-		(at 232.41 190.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "49fe44f3-568f-4cdf-b0e0-c7e122dcd2db")
-	)
 	(label "RUN"
 		(at 68.58 182.88 0)
 		(effects
@@ -9704,16 +9493,6 @@
 			(justify left bottom)
 		)
 		(uuid "583d78ab-b23e-4070-b51d-1db9cfffeef1")
-	)
-	(label "GPIO11"
-		(at 232.41 170.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5aed6b3a-04f5-4a29-b9e2-57f72d291914")
 	)
 	(label "GPIO1"
 		(at 232.41 144.78 0)
@@ -9755,17 +9534,8 @@
 		)
 		(uuid "7080787f-f605-4748-bba0-d0d6f4188f15")
 	)
-	(label "GPIO21"
-		(at 232.41 195.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "71451bf5-ed00-4c71-90f0-f6e2455d6d76")
-	)
-	(label "+5V"
+	(global_label "5V_EXT"
+		(shape passive)
 		(at 367.03 166.37 0)
 		(effects
 			(font
@@ -9775,7 +9545,8 @@
 		)
 		(uuid "784e4cf3-49c1-4202-8567-db17bf055db0")
 	)
-	(label "3V3"
+	(global_label "3V3"
+		(shape passive)
 		(at 340.36 210.82 90)
 		(effects
 			(font
@@ -9805,7 +9576,8 @@
 		)
 		(uuid "82dd2501-9f25-4866-b628-91181fb52a20")
 	)
-	(label "GND"
+	(global_label "GND"
+		(shape passive)
 		(at 367.03 189.23 0)
 		(effects
 			(font
@@ -9825,7 +9597,8 @@
 		)
 		(uuid "898ca0e1-a065-4123-95db-9f4d02cec0af")
 	)
-	(label "3V3"
+	(global_label "3V3"
+		(shape passive)
 		(at 367.03 173.99 0)
 		(effects
 			(font
@@ -9834,16 +9607,6 @@
 			(justify left bottom)
 		)
 		(uuid "89e47a0a-4fa1-440f-821f-2d7b9c91b067")
-	)
-	(label "GPIO18"
-		(at 232.41 187.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "95684ff8-cf68-4f6e-8736-c47e44858551")
 	)
 	(label "RUN"
 		(at 367.03 184.15 0)
@@ -9855,16 +9618,6 @@
 		)
 		(uuid "9b689546-d93f-4a93-a738-cadc7a8b993a")
 	)
-	(label "GPIO15"
-		(at 232.41 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9f491f3f-2776-4012-8faa-d2283939edc8")
-	)
 	(label "USB_D+"
 		(at 241.3 124.46 0)
 		(effects
@@ -9874,16 +9627,6 @@
 			(justify left bottom)
 		)
 		(uuid "a311f63b-64fb-446d-b76b-a79eeb05db76")
-	)
-	(label "GPIO8"
-		(at 232.41 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a55f8ab9-5651-4a2d-a07e-2f7bf41f1908")
 	)
 	(label "GPIO4"
 		(at 232.41 152.4 0)
@@ -9904,16 +9647,6 @@
 			(justify left bottom)
 		)
 		(uuid "a9b45dda-8c33-4908-97c1-679bc3e4604d")
-	)
-	(label "GPIO17"
-		(at 232.41 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "abeb33f0-0a27-43ee-8967-0476d48c6849")
 	)
 	(label "QSPI_SS"
 		(at 20.32 38.1 0)
@@ -9975,7 +9708,8 @@
 		)
 		(uuid "be0351aa-f49f-4425-9b7a-a0489e13fb7a")
 	)
-	(label "3V3"
+	(global_label "3V3"
+		(shape passive)
 		(at 367.03 168.91 0)
 		(effects
 			(font
@@ -10015,26 +9749,6 @@
 		)
 		(uuid "ce08c593-a25c-4f11-a687-6720cee8a3db")
 	)
-	(label "GPIO29"
-		(at 232.41 218.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d0b9f417-afa7-477f-8c92-d02c6c81ba31")
-	)
-	(label "GPIO13"
-		(at 232.41 175.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d7dda33d-4b3e-43aa-bf5c-fde8bd111a20")
-	)
 	(label "QSPI_SD0"
 		(at 83.82 46.99 0)
 		(effects
@@ -10044,16 +9758,6 @@
 			(justify left bottom)
 		)
 		(uuid "d880e9cb-f4fc-408e-bc98-333d1d3ca173")
-	)
-	(label "GPIO16"
-		(at 232.41 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dd008eb9-91eb-4fd0-a382-839a0376da8c")
 	)
 	(label "GPIO0"
 		(at 232.41 142.24 0)
@@ -10125,16 +9829,6 @@
 		)
 		(uuid "f2db86d1-26a7-4a47-8b37-2d9709e54c61")
 	)
-	(label "GPIO23"
-		(at 232.41 200.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f6735c45-a051-462a-a7b7-98d0f02f427d")
-	)
 	(label "XOUT"
 		(at 133.35 193.04 0)
 		(effects
@@ -10155,8 +9849,7 @@
 		)
 		(uuid "feed5199-d592-4edb-a1f3-cd1eea2a0568")
 	)
-	(global_label "XOUT"
-		(shape input)
+	(label "XOUT"
 		(at 74.93 101.6 0)
 		(effects
 			(font
@@ -10165,18 +9858,8 @@
 			(justify left)
 		)
 		(uuid "12f2e0f7-b6b0-42dd-8c66-5c763d949acd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.93 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 	)
-	(global_label "XIN"
-		(shape input)
+	(label "XIN"
 		(at 40.64 106.68 180)
 		(effects
 			(font
@@ -10185,15 +9868,6 @@
 			(justify right)
 		)
 		(uuid "b8a26461-309a-4a3b-b637-05becf579a3f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.64 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 	)
 	(symbol
 		(lib_id "rp2350-easyedapro:CapAcitance")
@@ -10221,7 +9895,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 137.16 128.27 0)
 			(effects
 				(font
@@ -10300,7 +9974,7 @@
 			(uuid "a729eddb-b2ba-44b1-b07c-8e2d07caa486")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C3")
 					(unit 1)
@@ -10334,7 +10008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 139.7 93.98 0)
 			(effects
 				(font
@@ -10413,7 +10087,7 @@
 			(uuid "888e6704-f1d2-4da8-a067-276d61f6e6ea")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C14")
 					(unit 1)
@@ -10447,7 +10121,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 234.95 93.98 0)
 			(effects
 				(font
@@ -10526,7 +10200,7 @@
 			(uuid "342975b9-3c51-4458-bf0f-577ce04a93d7")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C6")
 					(unit 1)
@@ -10560,7 +10234,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:R0402"
+		(property "Footprint" "rp2350:R0201_USB"
 			(at 233.68 132.08 0)
 			(effects
 				(font
@@ -10569,7 +10243,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/0402WGF270JTCE/25843.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2073828.html"
 			(at 233.68 132.08 0)
 			(effects
 				(font
@@ -10578,7 +10252,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "27 Ω 1% 0201"
 			(at 233.68 132.08 0)
 			(effects
 				(font
@@ -10587,7 +10261,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "0402WGF270JTCE"
+		(property "Manufacturer Part" "ERJ-1GNF27R0C"
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -10596,7 +10270,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "PANASONIC"
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -10605,7 +10279,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part" "C25100"
+		(property "Supplier Part" "C2073828"
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -10623,7 +10297,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part Name" "27Ω ±1% 62.5mW 厚膜电阻"
+		(property "LCSC Part Name" "27Ω ±1% 50mW 0201"
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -10639,7 +10313,7 @@
 			(uuid "e610df8d-ed62-4aed-a00d-8150e493938d")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "R3")
 					(unit 1)
@@ -10673,7 +10347,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 223.52 93.98 0)
 			(effects
 				(font
@@ -10752,7 +10426,7 @@
 			(uuid "f6e4993f-580b-4a11-9bbc-ef00b57902ab")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C5")
 					(unit 1)
@@ -10761,7 +10435,7 @@
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 184.15 231.14 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10769,7 +10443,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "18a69a36-561d-452b-98f9-c90a9deef26d")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR027"
 			(at 184.15 231.14 0)
 			(effects
 				(font
@@ -10778,7 +10452,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 184.15 237.49 0)
 			(effects
 				(font
@@ -10787,7 +10461,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 184.15 231.14 0)
 			(effects
 				(font
@@ -10818,9 +10492,9 @@
 			(uuid "65e51c90-32aa-41a3-952d-fea7d2b4e4e3")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -10852,7 +10526,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402_VREG"
 			(at 101.6 142.24 0)
 			(effects
 				(font
@@ -10931,7 +10605,7 @@
 			(uuid "30a79f89-cdca-4589-99b1-d475f89a21b4")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C2")
 					(unit 1)
@@ -10940,8 +10614,7 @@
 		)
 	)
 	(symbol
-		(lib_name "Ground-GND_2")
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 63.5 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10949,7 +10622,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1c57c3fd-8cd8-4458-b588-88783cb08c13")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR026"
 			(at 63.5 123.19 0)
 			(effects
 				(font
@@ -10966,7 +10639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 63.5 123.19 0)
 			(effects
 				(font
@@ -10997,17 +10670,16 @@
 			(uuid "03b8fa53-e489-4b9f-a995-745f89b007d3")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "Ground-GND_1")
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 40.64 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11015,7 +10687,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "292ac540-8d33-4983-bc25-f1c0fc4a2564")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR025"
 			(at 40.64 123.19 0)
 			(effects
 				(font
@@ -11032,7 +10704,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 40.64 123.19 0)
 			(effects
 				(font
@@ -11063,9 +10735,9 @@
 			(uuid "f177618a-88a8-429c-a42a-44bfd1f9c58d")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -11097,7 +10769,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 280.67 93.98 0)
 			(effects
 				(font
@@ -11176,7 +10848,7 @@
 			(uuid "d610584e-89da-4528-b806-723bcbb6e5bf")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C10")
 					(unit 1)
@@ -11210,7 +10882,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 128.27 93.98 0)
 			(effects
 				(font
@@ -11289,7 +10961,7 @@
 			(uuid "a1f2ba75-fa89-4702-9ed4-b84b757ed9c9")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C13")
 					(unit 1)
@@ -11323,7 +10995,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 212.09 93.98 0)
 			(effects
 				(font
@@ -11402,7 +11074,7 @@
 			(uuid "6bacebbe-882d-43e7-b8cf-e456148133d9")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C4")
 					(unit 1)
@@ -11411,7 +11083,7 @@
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 36.83 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11419,7 +11091,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3625d91e-1fe9-4daf-b78f-92f600e897b0")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR024"
 			(at 36.83 185.42 0)
 			(effects
 				(font
@@ -11428,7 +11100,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 36.83 191.77 0)
 			(effects
 				(font
@@ -11437,7 +11109,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 36.83 185.42 0)
 			(effects
 				(font
@@ -11468,9 +11140,9 @@
 			(uuid "e873ce9d-1356-49d5-9ecd-45e9e2385ffd")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -11493,7 +11165,7 @@
 				)
 			)
 		)
-		(property "Value" "20pF"
+		(property "Value" "15pF"
 			(at 64.77 121.92 90)
 			(effects
 				(font
@@ -11502,7 +11174,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 63.5 118.11 0)
 			(effects
 				(font
@@ -11511,7 +11183,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/0402CG200J500NT/1906.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1548.html"
 			(at 63.5 118.11 0)
 			(effects
 				(font
@@ -11520,7 +11192,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;"
+		(property "Description" "15 pF C0G, 0402"
 			(at 63.5 118.11 0)
 			(effects
 				(font
@@ -11529,7 +11201,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part" "C1554"
+		(property "Supplier Part" "C1548"
 			(at 63.5 118.11 0)
 			(effects
 				(font
@@ -11538,7 +11210,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "0402CG200J500NT"
+		(property "Manufacturer Part" "0402CG150J500NT"
 			(at 242.57 181.61 0)
 			(effects
 				(font
@@ -11565,7 +11237,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part Name" "20pF ±5% 50V"
+		(property "LCSC Part Name" "15 pF C0G ±5% 50 V 0402"
 			(at 242.57 181.61 0)
 			(effects
 				(font
@@ -11581,7 +11253,7 @@
 			(uuid "670744fd-b7bb-47b4-8980-9399a44f8483")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C18")
 					(unit 1)
@@ -11615,7 +11287,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:R0402"
+		(property "Footprint" "rp2350:R0201_USB"
 			(at 233.68 124.46 0)
 			(effects
 				(font
@@ -11624,7 +11296,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/0402WGF270JTCE/25843.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2073828.html"
 			(at 233.68 124.46 0)
 			(effects
 				(font
@@ -11633,7 +11305,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "27 Ω 1% 0201"
 			(at 233.68 124.46 0)
 			(effects
 				(font
@@ -11642,7 +11314,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "0402WGF270JTCE"
+		(property "Manufacturer Part" "ERJ-1GNF27R0C"
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -11651,7 +11323,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "PANASONIC"
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -11660,7 +11332,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part" "C25100"
+		(property "Supplier Part" "C2073828"
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -11678,7 +11350,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part Name" "27Ω ±1% 62.5mW 厚膜电阻"
+		(property "LCSC Part Name" "27Ω ±1% 50mW 0201"
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -11694,7 +11366,7 @@
 			(uuid "417b0d9e-d42e-4aed-9400-1fbe9df2c3da")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "R2")
 					(unit 1)
@@ -11728,7 +11400,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:R0402"
+		(property "Footprint" "rp2350:R0402"
 			(at 115.57 123.19 0)
 			(effects
 				(font
@@ -11807,7 +11479,7 @@
 			(uuid "e50e1a17-dc53-499f-80f4-bfc63c4caee1")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "R1")
 					(unit 1)
@@ -11840,7 +11512,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:qfn-60_l7.0-w7.0-p0.40-tl-ep4.0"
+		(property "Footprint" "rp2350:QFN-60_L7.0-W7.0-P0.40-TL-EP3.4"
 			(at 151.13 124.46 0)
 			(effects
 				(font
@@ -12096,7 +11768,7 @@
 			(uuid "eaa2ca4e-a174-4ad2-bc54-971ba21dd323")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "U1")
 					(unit 1)
@@ -12105,7 +11777,7 @@
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 154.94 17.78 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12113,7 +11785,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4a3521c4-5447-4e19-9dec-e605cdd42009")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR023"
 			(at 154.94 17.78 0)
 			(effects
 				(font
@@ -12122,7 +11794,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 154.94 11.43 0)
 			(effects
 				(font
@@ -12131,7 +11803,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 154.94 17.78 0)
 			(effects
 				(font
@@ -12162,9 +11834,9 @@
 			(uuid "ee7d6578-91bd-4968-bcdd-5551ec93c292")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -12196,7 +11868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 151.13 93.98 0)
 			(effects
 				(font
@@ -12275,7 +11947,7 @@
 			(uuid "141ac1f9-e44e-4c3a-b97a-ef3a3cc1114b")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C15")
 					(unit 1)
@@ -12292,7 +11964,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4b1e0e48-d010-4175-8f1c-4e5534d2ce6f")
-		(property "Reference" "RST"
+		(property "Reference" "SW2"
 			(at 43.18 180.34 0)
 			(effects
 				(font
@@ -12308,7 +11980,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:SW-SMD_L3.9-W3.0-P4.45"
+		(property "Footprint" "rp2350:SW-SMD_L3.9-W3.0-P4.45"
 			(at 48.26 182.88 0)
 			(effects
 				(font
@@ -12387,9 +12059,9 @@
 			(uuid "2ffc1616-af4f-4945-b81e-93645d13f75d")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "RST")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -12421,7 +12093,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 92.71 27.94 0)
 			(effects
 				(font
@@ -12500,7 +12172,7 @@
 			(uuid "41ad20fe-6103-4fc6-9795-75d36975fc9f")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C16")
 					(unit 1)
@@ -12509,7 +12181,7 @@
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 137.16 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12517,7 +12189,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4cb36225-a65a-4533-a919-3e70e32a83ad")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR022"
 			(at 137.16 133.35 0)
 			(effects
 				(font
@@ -12526,7 +12198,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 137.16 139.7 0)
 			(effects
 				(font
@@ -12535,7 +12207,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 137.16 133.35 0)
 			(effects
 				(font
@@ -12566,9 +12238,9 @@
 			(uuid "0e812a68-faf1-45d0-9d70-be67c167f0f3")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -12600,7 +12272,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 269.24 93.98 0)
 			(effects
 				(font
@@ -12679,7 +12351,7 @@
 			(uuid "d8eeaf0d-a1b6-4aeb-8e44-a95ea9a40464")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C9")
 					(unit 1)
@@ -12692,7 +12364,7 @@
 		(at 356.87 177.8 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "53c3674c-77ca-43a5-a440-ceba497f9c73")
@@ -12704,7 +12376,7 @@
 				)
 			)
 		)
-		(property "Value" "PZ200-2-10-Z"
+		(property "Value" "Module edge 2x10 2mm"
 			(at 351.79 194.31 0)
 			(effects
 				(font
@@ -12712,7 +12384,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:HDR-TH_20P-P2.00-V-M-R2-C10-S2.00"
+		(property "Footprint" "rp2350:Module_Edge_2x10_P2mm"
 			(at 356.87 177.8 0)
 			(effects
 				(font
@@ -12721,7 +12393,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/PZ200-2-10-Z/3178376.html"
+		(property "Datasheet" ""
 			(at 356.87 177.8 0)
 			(effects
 				(font
@@ -12730,7 +12402,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "插针结构:2x10P;间距:2mm;行距:2mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数:20P;额定电流:1.5A;额定电压:-;配合针长度:4mm;塑高:2mm;端接针长度:2.8mm;触头材质:黄铜;工作温度:-40°C~+105°C;颜色:黑色;"
+		(property "Description" "2 mm pitch module contacts with one castellated row and one inner plated row"
 			(at 356.87 177.8 0)
 			(effects
 				(font
@@ -12739,51 +12411,11 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "PZ200-2-10-Z"
-			(at 356.87 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "HCTL(华灿天禄)"
-			(at 356.87 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C2905996"
-			(at 356.87 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 356.87 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "2x10P 间距:2mm 方针 直插"
-			(at 356.87 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
+
+
+
+
 		(pin "1"
 			(uuid "4b75616a-26cc-456d-acf0-43bef9ce3c97")
 		)
@@ -12845,7 +12477,7 @@
 			(uuid "407802ad-81e6-4d6d-aeb8-ab00e8cac9ce")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "H5")
 					(unit 1)
@@ -12854,7 +12486,7 @@
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 92.71 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12862,7 +12494,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5549b060-eebb-4b5a-924a-66ce36087e0c")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR021"
 			(at 92.71 33.02 0)
 			(effects
 				(font
@@ -12871,7 +12503,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 92.71 39.37 0)
 			(effects
 				(font
@@ -12880,7 +12512,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 92.71 33.02 0)
 			(effects
 				(font
@@ -12911,9 +12543,9 @@
 			(uuid "c9db52e4-4da5-4320-aa0b-dbe9cbdd6dac")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -12945,7 +12577,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 257.81 93.98 0)
 			(effects
 				(font
@@ -13024,74 +12656,9 @@
 			(uuid "56496389-1dec-4bb8-867e-5446d778d428")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "rp2350-easyedapro:5-Voltage")
-		(at 139.7 30.48 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "67db2c34-d9aa-4f82-93b6-b92c19e87e59")
-		(property "Reference" "#PWR?"
-			(at 139.7 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 139.7 26.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "rp2350-easyedapro:"
-			(at 139.7 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power-5V"
-			(at 139.7 30.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5a47b101-3c91-4dfb-bef4-26fdf3295e03")
-		)
-		(instances
-			(project ""
-				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
 					(unit 1)
 				)
 			)
@@ -13123,7 +12690,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:R0402"
+		(property "Footprint" "rp2350:R0402"
 			(at 341.63 66.04 0)
 			(effects
 				(font
@@ -13202,7 +12769,7 @@
 			(uuid "0d193d39-7b65-46d1-94d9-22ee94b83fdc")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "R13")
 					(unit 1)
@@ -13236,7 +12803,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:R0402"
+		(property "Footprint" "rp2350:R0402"
 			(at 341.63 55.88 0)
 			(effects
 				(font
@@ -13315,7 +12882,7 @@
 			(uuid "f6e940bb-ecb3-4aad-99d1-b1899a59311b")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "R14")
 					(unit 1)
@@ -13349,7 +12916,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:OSC-SMD_4P-L3.2-W2.5-BL"
+		(property "Footprint" "rp2350:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
 			(at 52.07 104.14 0)
 			(effects
 				(font
@@ -13358,7 +12925,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/X322512MSB4SI/9522.html"
+		(property "Datasheet" "https://abracon.com/datasheets/ABM8-272-T3.pdf"
 			(at 52.07 104.14 0)
 			(effects
 				(font
@@ -13367,7 +12934,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "晶振类型:贴片无源晶振;频率:12MHz;频率公差:±10ppm;频率稳定度:±30ppm;负载电容:9pF;工作温度:-40°C~+85°C;"
+		(property "Description" "12 MHz, CL 10 pF, ESR 50 Ω max"
 			(at 52.07 104.14 0)
 			(effects
 				(font
@@ -13376,7 +12943,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "X322512MSB4SI"
+		(property "Manufacturer Part" "ABM8-272-T3"
 			(at 52.07 104.14 0)
 			(effects
 				(font
@@ -13385,7 +12952,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YXC(扬兴晶振)"
+		(property "Manufacturer" "Abracon"
 			(at 52.07 104.14 0)
 			(effects
 				(font
@@ -13394,7 +12961,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part" "C9002"
+		(property "Supplier Part" "C20625731"
 			(at 52.07 104.14 0)
 			(effects
 				(font
@@ -13412,7 +12979,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part Name" "YSX321SL 12MHZ 4P 3225 20PF ±10PPM -40~85°C (±20PPM)"
+		(property "LCSC Part Name" "ABM8-272-T3 12 MHz"
 			(at 52.07 104.14 0)
 			(effects
 				(font
@@ -13434,7 +13001,7 @@
 			(uuid "fe013857-3d87-4909-be7a-316bbed837ef")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "X1")
 					(unit 1)
@@ -13467,7 +13034,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "rp2350:SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL"
 			(at 55.88 41.91 0)
 			(effects
 				(font
@@ -13564,7 +13131,7 @@
 			(uuid "af51f47c-3ea1-472c-a765-71f1be85b9ae")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "U4")
 					(unit 1)
@@ -13598,7 +13165,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402_VREG"
 			(at 111.76 142.24 0)
 			(effects
 				(font
@@ -13677,7 +13244,7 @@
 			(uuid "6e9530e5-5578-401c-bbab-bf6c8277cf3f")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C1")
 					(unit 1)
@@ -13694,7 +13261,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7e456250-d183-4554-95e9-c6d10b92f381")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR019"
 			(at 228.6 31.75 0)
 			(effects
 				(font
@@ -13711,7 +13278,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 228.6 31.75 0)
 			(effects
 				(font
@@ -13742,9 +13309,9 @@
 			(uuid "b1174dc1-8f11-45be-bd58-b666f0c7bd2f")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -13767,7 +13334,7 @@
 				)
 			)
 		)
-		(property "Value" "20pF"
+		(property "Value" "15pF"
 			(at 41.91 121.92 90)
 			(effects
 				(font
@@ -13776,7 +13343,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 40.64 118.11 0)
 			(effects
 				(font
@@ -13785,7 +13352,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/0402CG200J500NT/1906.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C1548.html"
 			(at 40.64 118.11 0)
 			(effects
 				(font
@@ -13794,7 +13361,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;"
+		(property "Description" "15 pF C0G, 0402"
 			(at 40.64 118.11 0)
 			(effects
 				(font
@@ -13803,7 +13370,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part" "C1554"
+		(property "Supplier Part" "C1548"
 			(at 40.64 118.11 0)
 			(effects
 				(font
@@ -13812,7 +13379,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "0402CG200J500NT"
+		(property "Manufacturer Part" "0402CG150J500NT"
 			(at 219.71 158.75 0)
 			(effects
 				(font
@@ -13839,7 +13406,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part Name" "20pF ±5% 50V"
+		(property "LCSC Part Name" "15 pF C0G ±5% 50 V 0402"
 			(at 219.71 158.75 0)
 			(effects
 				(font
@@ -13855,7 +13422,7 @@
 			(uuid "60847917-bc27-46ef-a2bd-c0af188b75c7")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C17")
 					(unit 1)
@@ -13872,7 +13439,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "91ec4143-da77-4e69-91c7-a9ac9673707a")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR018"
 			(at 204.47 88.9 0)
 			(effects
 				(font
@@ -13890,7 +13457,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 204.47 88.9 0)
 			(effects
 				(font
@@ -13921,9 +13488,9 @@
 			(uuid "6a88d844-d4c9-48d2-8c1c-b0e949395b5e")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -13954,7 +13521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:USB-C_SMD-TYPE-C-31-M-12_1"
+		(property "Footprint" "rp2350:USB-C_SMD-TYPE-C-31-M-12_1"
 			(at 154.94 41.91 0)
 			(effects
 				(font
@@ -14075,7 +13642,7 @@
 			(uuid "2cc1ec40-a3c7-4b4c-b269-7b4eb41c9f3e")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "USBC2")
 					(unit 1)
@@ -14108,7 +13675,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR"
+		(property "Footprint" "rp2350:SOT23_XC6206"
 			(at 250.19 38.1 0)
 			(effects
 				(font
@@ -14190,7 +13757,7 @@
 			(uuid "66507da8-c2be-4f8e-ab85-04a7567551ab")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "U3")
 					(unit 1)
@@ -14224,7 +13791,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0603"
+		(property "Footprint" "rp2350:C0603_INPUT"
 			(at 228.6 39.37 0)
 			(effects
 				(font
@@ -14319,7 +13886,7 @@
 			(uuid "338d87b3-67a6-48cd-a4e2-03599be6fbd2")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C19")
 					(unit 1)
@@ -14336,7 +13903,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a728e2ee-d937-4992-8154-68da1778e46e")
-		(property "Reference" "BOOT"
+		(property "Reference" "SW1"
 			(at 43.18 171.45 0)
 			(effects
 				(font
@@ -14352,7 +13919,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:SW-SMD_L3.9-W3.0-P4.45"
+		(property "Footprint" "rp2350:SW-SMD_L3.9-W3.0-P4.45"
 			(at 48.26 173.99 0)
 			(effects
 				(font
@@ -14431,16 +13998,16 @@
 			(uuid "c43faa5e-486d-4898-8adf-7c3396b358fb")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "BOOT")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Power-VCC")
+		(lib_id "rp2350-easyedapro:1V1")
 		(at 161.29 88.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14448,7 +14015,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a73aee87-d378-40ec-a3e4-7f6b8f3ea30b")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR017"
 			(at 161.29 88.9 0)
 			(effects
 				(font
@@ -14466,7 +14033,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 161.29 88.9 0)
 			(effects
 				(font
@@ -14497,9 +14064,9 @@
 			(uuid "486fc8b0-1ccf-4559-b6b4-6de794b8cece")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -14514,7 +14081,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a77f1844-bf91-42e6-b7a8-202c5eaf5bd8")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR016"
 			(at 33.02 24.13 0)
 			(effects
 				(font
@@ -14532,7 +14099,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 33.02 24.13 0)
 			(effects
 				(font
@@ -14563,9 +14130,9 @@
 			(uuid "786b5773-5648-4cac-9bf9-a4fc49293aa5")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -14597,7 +14164,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:R0402"
+		(property "Footprint" "rp2350:R0402"
 			(at 60.96 182.88 0)
 			(effects
 				(font
@@ -14676,7 +14243,7 @@
 			(uuid "4938ea8f-a4a8-4a27-9271-354643ff0881")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "R12")
 					(unit 1)
@@ -14685,7 +14252,7 @@
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 128.27 99.06 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14693,7 +14260,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ad41411f-05b5-4899-8d0d-d2b2021c29e3")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR015"
 			(at 128.27 99.06 0)
 			(effects
 				(font
@@ -14702,7 +14269,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 128.27 105.41 0)
 			(effects
 				(font
@@ -14711,7 +14278,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 128.27 99.06 0)
 			(effects
 				(font
@@ -14742,16 +14309,16 @@
 			(uuid "bf813bfa-e107-40ce-90e9-0c9d34e60445")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 31.75 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14759,7 +14326,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ad7a655b-ad50-4e05-8b37-278b36a2861b")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR014"
 			(at 31.75 45.72 0)
 			(effects
 				(font
@@ -14768,7 +14335,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 31.75 52.07 0)
 			(effects
 				(font
@@ -14777,7 +14344,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 31.75 45.72 0)
 			(effects
 				(font
@@ -14808,9 +14375,9 @@
 			(uuid "983442d8-0fae-441e-b06b-57486f9fd709")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -14842,7 +14409,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0603"
+		(property "Footprint" "rp2350:C0603"
 			(at 273.05 39.37 0)
 			(effects
 				(font
@@ -14937,7 +14504,7 @@
 			(uuid "d5fa558f-41f4-4af9-abec-f5a54ce3b8d9")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C20")
 					(unit 1)
@@ -14952,7 +14519,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b2f8f8b8-3ded-4089-8727-b5bb066d368f")
 		(property "Reference" "H3"
 			(at 351.79 198.12 90)
@@ -14970,7 +14537,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:HDR-TH_4P-P2.54-V-F"
+		(property "Footprint" "rp2350:HDR-TH_4P-P2.54-V-F"
 			(at 344.17 198.12 0)
 			(effects
 				(font
@@ -15019,7 +14586,7 @@
 			(uuid "5c981b9f-4139-4e50-ad4e-f467ffe720a9")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "H3")
 					(unit 1)
@@ -15028,7 +14595,7 @@
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 154.94 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15036,7 +14603,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b789faeb-81cd-427d-9ab8-7de8fad9460f")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR013"
 			(at 154.94 60.96 0)
 			(effects
 				(font
@@ -15045,7 +14612,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 154.94 67.31 0)
 			(effects
 				(font
@@ -15054,7 +14621,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 154.94 60.96 0)
 			(effects
 				(font
@@ -15085,9 +14652,9 @@
 			(uuid "40c8e5d2-c5cc-47a3-9c3c-e6157e3a92c6")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -15098,11 +14665,11 @@
 		(at 0 297.18 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(dnp no)
 		(uuid "bc3a28f9-e2fd-4883-95dd-acacd5e18d0b")
-		(property "Reference" "?"
+		(property "Reference" "FRAME1"
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -15118,7 +14685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 0 297.18 0)
 			(effects
 				(font
@@ -15250,9 +14817,9 @@
 			)
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "?")
+					(reference "FRAME1")
 					(unit 1)
 				)
 			)
@@ -15267,7 +14834,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c03be7b9-2c57-4b65-9f1c-b313a4eb5e99")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR012"
 			(at 82.55 22.86 0)
 			(effects
 				(font
@@ -15285,7 +14852,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 82.55 22.86 0)
 			(effects
 				(font
@@ -15316,9 +14883,9 @@
 			(uuid "96fa753a-f7a4-48a3-9efb-b1ac1e4efbc6")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -15333,7 +14900,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c2ad9636-98a8-423f-b2e7-737b13d909c0")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR011"
 			(at 101.6 120.65 0)
 			(effects
 				(font
@@ -15351,7 +14918,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 101.6 120.65 0)
 			(effects
 				(font
@@ -15382,16 +14949,16 @@
 			(uuid "1acc9679-cba6-446f-8996-4cfb9381d920")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 356.87 69.85 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15399,7 +14966,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c350ded1-3f9d-40cd-87df-9d83a21afdfc")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR010"
 			(at 356.87 69.85 0)
 			(effects
 				(font
@@ -15408,7 +14975,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 356.87 76.2 0)
 			(effects
 				(font
@@ -15417,7 +14984,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 356.87 69.85 0)
 			(effects
 				(font
@@ -15448,9 +15015,9 @@
 			(uuid "fa0ebe65-3114-4e86-a07f-e14d7d553458")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -15465,7 +15032,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c9c96f53-042c-49f3-89dc-e0da48bdaa72")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR009"
 			(at 273.05 31.75 0)
 			(effects
 				(font
@@ -15483,7 +15050,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 273.05 31.75 0)
 			(effects
 				(font
@@ -15514,17 +15081,16 @@
 			(uuid "59ac6f72-b54a-49f7-8982-b7e857aae6ac")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR009")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "Ground-GND_4")
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 44.45 101.6 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15532,7 +15098,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "caec6e93-2f8f-461c-a22d-e505c09d9546")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR008"
 			(at 44.45 101.6 0)
 			(effects
 				(font
@@ -15549,7 +15115,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 44.45 101.6 0)
 			(effects
 				(font
@@ -15580,9 +15146,9 @@
 			(uuid "0b37df72-29f2-477d-9aac-18299413e197")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR008")
 					(unit 1)
 				)
 			)
@@ -15613,7 +15179,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:LED0603-R-RD_WHITE"
+		(property "Footprint" "rp2350:LED0603-R-RD_WHITE"
 			(at 351.79 67.31 0)
 			(effects
 				(font
@@ -15692,7 +15258,7 @@
 			(uuid "071c2637-f232-42ce-809f-87626d20662c")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "LED2")
 					(unit 1)
@@ -15726,7 +15292,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:IND-SMD_L2.0-W1.6_FTC201610S"
+		(property "Footprint" "rp2350:L_AOTA_B201610_3R3"
 			(at 121.92 139.7 0)
 			(effects
 				(font
@@ -15735,7 +15301,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230602/8FFEDA9C0247A92A0D4B67554BFE4091.pdf"
+		(property "Datasheet" "https://abracon.com/datasheets/AOTA-B201610S3R3-101-T.pdf"
 			(at 121.92 139.7 0)
 			(effects
 				(font
@@ -15744,7 +15310,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "电感值:3.3uH;精度:±20%;额定电流:1.7A;饱和电流(Isat):2.3A;类型:一体成型电感;"
+		(property "Description" "3.3 µH; 标记端接 1V1"
 			(at 121.92 139.7 0)
 			(effects
 				(font
@@ -15753,7 +15319,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "FTC201610S3R3MBCA"
+		(property "Manufacturer Part" "AOTA-B201610S3R3-101-T"
 			(at 121.92 139.7 0)
 			(effects
 				(font
@@ -15762,7 +15328,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "cjiang(长江微电)"
+		(property "Manufacturer" "ABRACON"
 			(at 121.92 139.7 0)
 			(effects
 				(font
@@ -15771,7 +15337,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part" "C5832345"
+		(property "Supplier Part" "C42411119"
 			(at 121.92 139.7 0)
 			(effects
 				(font
@@ -15789,7 +15355,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part Name" "3.3uH ±20% 2.3A"
+		(property "LCSC Part Name" "3.3µH 0806 2.1A 有极性电感"
 			(at 121.92 139.7 0)
 			(effects
 				(font
@@ -15805,7 +15371,7 @@
 			(uuid "a6c5efc2-3a35-4c03-8037-a0e17ebf19eb")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "L1")
 					(unit 1)
@@ -15814,8 +15380,7 @@
 		)
 	)
 	(symbol
-		(lib_name "Ground-GND_3")
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 59.69 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15823,7 +15388,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dbbc46dd-8c57-4dd5-8148-01fde64050d3")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR007"
 			(at 59.69 106.68 0)
 			(effects
 				(font
@@ -15840,7 +15405,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 59.69 106.68 0)
 			(effects
 				(font
@@ -15871,9 +15436,9 @@
 			(uuid "6607aa16-cf59-459e-870b-56ca8f508b91")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR007")
 					(unit 1)
 				)
 			)
@@ -15905,7 +15470,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:R0402"
+		(property "Footprint" "rp2350:R0402"
 			(at 33.02 29.21 0)
 			(effects
 				(font
@@ -15984,7 +15549,7 @@
 			(uuid "4225f7d7-f1f5-492b-9142-b6e60f48506d")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "R4")
 					(unit 1)
@@ -16018,7 +15583,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 292.1 93.98 0)
 			(effects
 				(font
@@ -16097,7 +15662,7 @@
 			(uuid "57ada2d7-8425-466f-998d-4c539546e294")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C11")
 					(unit 1)
@@ -16131,7 +15696,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:R0402"
+		(property "Footprint" "rp2350:R0402"
 			(at 69.85 101.6 0)
 			(effects
 				(font
@@ -16210,7 +15775,7 @@
 			(uuid "d9cd21d7-bf0d-42c4-b311-e94193c720f6")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "R10")
 					(unit 1)
@@ -16243,7 +15808,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:LED0603-RD"
+		(property "Footprint" "rp2350:LED0603-RD"
 			(at 351.79 55.88 0)
 			(effects
 				(font
@@ -16322,7 +15887,7 @@
 			(uuid "be6dfaa6-2b8c-4f59-90a1-28da4bf3ab03")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "LED1")
 					(unit 1)
@@ -16339,7 +15904,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ed5906c3-8d3c-4250-83fb-52aa9230c585")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR006"
 			(at 336.55 66.04 0)
 			(effects
 				(font
@@ -16356,7 +15921,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 336.55 66.04 0)
 			(effects
 				(font
@@ -16387,16 +15952,16 @@
 			(uuid "4b469c7d-1e67-4264-a98f-48da21af1217")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR006")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 273.05 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16404,7 +15969,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "eed1cd50-d3d7-4b01-b586-c985cd73fb1a")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR005"
 			(at 273.05 43.18 0)
 			(effects
 				(font
@@ -16413,7 +15978,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 273.05 49.53 0)
 			(effects
 				(font
@@ -16422,7 +15987,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 273.05 43.18 0)
 			(effects
 				(font
@@ -16453,16 +16018,16 @@
 			(uuid "114fc7ab-17ff-4439-b74a-c12b8e5e6748")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR005")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 292.1 99.06 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16470,7 +16035,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f136bf1c-a9d8-421c-9cae-264b0ff0abad")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR004"
 			(at 292.1 99.06 0)
 			(effects
 				(font
@@ -16479,7 +16044,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 292.1 105.41 0)
 			(effects
 				(font
@@ -16488,7 +16053,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 292.1 99.06 0)
 			(effects
 				(font
@@ -16519,16 +16084,16 @@
 			(uuid "083447dd-a4b2-4dfa-95d7-e6a3a7bc905a")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR004")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Power-VCC")
+		(lib_id "rp2350-easyedapro:1V1")
 		(at 111.76 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16536,7 +16101,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f1d2c98d-6cc7-439d-b8c3-2288c81860ef")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR003"
 			(at 111.76 134.62 0)
 			(effects
 				(font
@@ -16554,7 +16119,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 111.76 134.62 0)
 			(effects
 				(font
@@ -16585,9 +16150,9 @@
 			(uuid "3e8743ed-e449-4f48-a1be-acd25d94bc92")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR003")
 					(unit 1)
 				)
 			)
@@ -16598,7 +16163,7 @@
 		(at 332.74 177.8 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "f553c18b-3610-4eb6-b89a-ae8d18386ebc")
@@ -16610,7 +16175,7 @@
 				)
 			)
 		)
-		(property "Value" "PZ200-2-10-Z"
+		(property "Value" "Module edge 2x10 2mm"
 			(at 327.66 194.31 0)
 			(effects
 				(font
@@ -16618,7 +16183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:HDR-TH_20P-P2.00-V-M-R2-C10-S2.00"
+		(property "Footprint" "rp2350:Module_Edge_2x10_P2mm"
 			(at 332.74 177.8 0)
 			(effects
 				(font
@@ -16627,7 +16192,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/PZ200-2-10-Z/3178376.html"
+		(property "Datasheet" ""
 			(at 332.74 177.8 0)
 			(effects
 				(font
@@ -16636,7 +16201,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "插针结构:2x10P;间距:2mm;行距:2mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数:20P;额定电流:1.5A;额定电压:-;配合针长度:4mm;塑高:2mm;端接针长度:2.8mm;触头材质:黄铜;工作温度:-40°C~+105°C;颜色:黑色;"
+		(property "Description" "2 mm pitch module contacts with one castellated row and one inner plated row"
 			(at 332.74 177.8 0)
 			(effects
 				(font
@@ -16645,51 +16210,11 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part" "PZ200-2-10-Z"
-			(at 332.74 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "HCTL(华灿天禄)"
-			(at 332.74 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C2905996"
-			(at 332.74 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 332.74 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "2x10P 间距:2mm 方针 直插"
-			(at 332.74 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+
+
+
+
+
 		(pin "1"
 			(uuid "f34ee8a4-040d-4fc5-90b8-5026a4d2b997")
 		)
@@ -16751,7 +16276,7 @@
 			(uuid "d7de5d78-03d3-4902-80b1-1dbb5c2b5209")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "H4")
 					(unit 1)
@@ -16785,7 +16310,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:C0402"
+		(property "Footprint" "rp2350:C0402"
 			(at 246.38 93.98 0)
 			(effects
 				(font
@@ -16864,7 +16389,7 @@
 			(uuid "fd005202-a9ee-427b-b1ff-1ab00dbbb4a0")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "C7")
 					(unit 1)
@@ -16898,7 +16423,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:R0402"
+		(property "Footprint" "rp2350:R0402_BOOT"
 			(at 60.96 173.99 0)
 			(effects
 				(font
@@ -16977,7 +16502,7 @@
 			(uuid "96933939-1732-4273-90e5-94c059be1e29")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
 					(reference "R11")
 					(unit 1)
@@ -16986,7 +16511,7 @@
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 101.6 147.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16994,7 +16519,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fc96f829-61ac-45f0-8533-c2a2e8266246")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR002"
 			(at 101.6 147.32 0)
 			(effects
 				(font
@@ -17003,7 +16528,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 101.6 153.67 0)
 			(effects
 				(font
@@ -17012,7 +16537,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 101.6 147.32 0)
 			(effects
 				(font
@@ -17043,16 +16568,16 @@
 			(uuid "93c057e0-69fc-49f2-b1ba-23272eb20b52")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR002")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "rp2350-easyedapro:Ground-GND")
+		(lib_id "power:GND")
 		(at 228.6 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17060,7 +16585,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ff604e95-1054-40bb-8dac-c48cab1b081b")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR001"
 			(at 228.6 43.18 0)
 			(effects
 				(font
@@ -17069,7 +16594,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "GND"
 			(at 228.6 49.53 0)
 			(effects
 				(font
@@ -17078,7 +16603,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "rp2350-easyedapro:"
+		(property "Footprint" ""
 			(at 228.6 43.18 0)
 			(effects
 				(font
@@ -17109,12 +16634,148 @@
 			(uuid "8788e1a7-8621-4e6f-80d6-5a517c9f5f1f")
 		)
 		(instances
-			(project ""
+			(project "rp2350"
 				(path "/f2ba56c5-3c9c-4452-9093-aae16d52698f"
-					(reference "#PWR?")
+					(reference "#PWR001")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(wire
+		(pts (xy 139.7 35.56) (xy 146.05 35.56))
+		(stroke (width 0) (type default))
+		(uuid "8448d656-6beb-4f18-928e-98b2c4b85c74")
+	)
+	(label "CC1" (at 139.7 35.56 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "841c0fed-7b2a-41d9-af3f-284bf1e23cfd"))
+	(symbol
+		(lib_id "rp2350-easyedapro:电阻") (at 153.67 69.85 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "0a2f9237-2570-4c22-ae5a-391179e4b85e")
+		(property "Reference" "R15" (at 153.67 67.85 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "rp2350:R0402_CC1" (at 153.67 67.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "5.1kΩ" (at 153.67 71.85 0) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer Part" "0402WGF5101TCE" (at 153.67 67.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier Part" "C25905" (at 153.67 67.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part Name" "5.1 kΩ ±1% 0402" (at 153.67 67.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "UNI-ROYAL(厚声)" (at 153.67 67.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier" "LCSC" (at 153.67 67.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 153.67 67.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "USB Type-C Rd" (at 153.67 67.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "575ee0f3-8a0d-4a9b-9264-e3d42ead8802")) (pin "2" (uuid "d762ce07-0774-4aa5-b323-f867b5883c08"))
+		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "R15") (unit 1))))
+	)
+	(wire
+		(pts (xy 142.24 69.85) (xy 148.59 69.85))
+		(stroke (width 0) (type default))
+		(uuid "27517790-6b25-48a1-9918-62a24daa4e4a")
+	)
+	(wire
+		(pts (xy 158.75 69.85) (xy 165.1 69.85))
+		(stroke (width 0) (type default))
+		(uuid "4408f66c-cf06-4302-95f2-3a72e9f75eb9")
+	)
+	(label "CC1" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "467c29ae-440a-464d-a7e3-19065a99600b"))
+	(global_label "GND"
+		(shape passive) (at 165.1 69.85 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ccd212f1-e6f8-44fc-b854-616b8c2c109b"))
+	(wire
+		(pts (xy 139.7 50.8) (xy 146.05 50.8))
+		(stroke (width 0) (type default))
+		(uuid "7bda34df-0c57-4e17-b053-6e83ad6ebfc6")
+	)
+	(label "CC2" (at 139.7 50.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9483f79e-a7df-4808-8cc5-fbf2ab35e0d7"))
+	(symbol
+		(lib_id "rp2350-easyedapro:电阻") (at 153.67 77.47 0) (unit 1)
+		(in_bom yes) (on_board yes) (dnp no) (uuid "79a8310b-fba9-4f88-9bfd-f31e42497107")
+		(property "Reference" "R16" (at 153.67 75.47 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "rp2350:R0402_CC2" (at 153.67 75.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "5.1kΩ" (at 153.67 79.47 0) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer Part" "0402WGF5101TCE" (at 153.67 75.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier Part" "C25905" (at 153.67 75.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part Name" "5.1 kΩ ±1% 0402" (at 153.67 75.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "UNI-ROYAL(厚声)" (at 153.67 75.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Supplier" "LCSC" (at 153.67 75.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 153.67 75.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "USB Type-C Rd" (at 153.67 75.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "7734fc1f-708a-4f74-8d53-50edd2a016d9")) (pin "2" (uuid "7577e2ad-5421-4068-b87b-c098fad81ca1"))
+		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "R16") (unit 1))))
+	)
+	(wire
+		(pts (xy 142.24 77.47) (xy 148.59 77.47))
+		(stroke (width 0) (type default))
+		(uuid "077a3666-1aa9-4a99-a09f-001b3aa9a015")
+	)
+	(wire
+		(pts (xy 158.75 77.47) (xy 165.1 77.47))
+		(stroke (width 0) (type default))
+		(uuid "2450c17a-96a7-4b82-855f-477ea3302298")
+	)
+	(label "CC2" (at 142.24 77.47 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cc3fe0ba-394b-4400-b659-c764b3bba224"))
+	(global_label "GND"
+		(shape passive) (at 165.1 77.47 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9252866b-5945-4ca7-b752-b1e015091703"))
+	(no_connect
+		(at 146.05 33.02)
+		(uuid "d7aa0000-57d4-48b2-be98-9d06e1629c63")
+	)
+	(no_connect
+		(at 146.05 48.26)
+		(uuid "369073a5-fb01-4d32-86b6-751e1bf02947")
+	)
+	(symbol (lib_id "rp2350-easyedapro:BAT54C") (at 195.58 38.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "aff81e5e-e196-4a84-990e-5d9a472ea273")
+		(property "Reference" "D1" (at 195.58 32 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "BAT54C" (at 195.58 34 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "rp2350:SOT-23-3_L2.9-W1.6-P1.90-LS2.8-BR" (at 195.58 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/BAT54C.pdf" (at 195.58 38.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Dual Schottky common cathode" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer Part" "BAT54C-7-F" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Manufacturer" "DIODES" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Supplier Part" "C134405" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "Supplier" "LCSC" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(property "LCSC Part Name" "BAT54C-7-F SOT-23" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+		(pin "1" (uuid "f5394e86-5074-49f8-ba48-2c113ff68b29")) (pin "2" (uuid "a995b3a6-ffeb-41f8-8e60-d2de82183d15")) (pin "3" (uuid "f01f039b-d199-43f1-ae42-15863a875ce5"))
+		(instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "D1") (unit 1))))
+	)
+	(global_label "VBUS" (shape passive) (at 187.96 38.1 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c789444e-22b7-4968-8e2b-4615ce3d1745"))
+	(global_label "5V_EXT" (shape passive) (at 203.2 38.1 180) (effects (font (size 1.27 1.27)) (justify left)) (uuid "de243b60-1f88-4fee-a410-4a76553391a6"))
+	(global_label "+5V" (shape passive) (at 195.58 43.18 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "98352e5a-f0fd-4537-8579-707c3925a2f1"))
+	(global_label "VBUS" (shape passive) (at 139.7 30.48 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bed8a071-614b-4c8d-a91f-8e87683f9305"))
+	(symbol (lib_id "power:PWR_FLAG") (at 182.88 59.69 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9cc3c0bc-e546-44d5-b4e3-ac95b3af1eb8")
+		(property "Reference" "#FLG01" (at 182.88 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 183 56 0) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "ea237f73-5534-4158-99c5-ff919c7bc0e5")) (instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "#FLG01") (unit 1))))
+	)
+	(global_label "GND" (shape passive) (at 182.88 59.69 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "91999cb3-d995-4fac-b7db-3d8607ed5dfb"))
+	(symbol (lib_id "power:PWR_FLAG") (at 199.39 59.69 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0a196ebb-2dcc-4646-8d73-6bab4c812d3a")
+		(property "Reference" "#FLG02" (at 199.39 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 199 56 0) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "701c933a-6062-432c-afb7-bdc677eede37")) (instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "#FLG02") (unit 1))))
+	)
+	(global_label "+5V" (shape passive) (at 199.39 59.69 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6ce006c8-dbd2-47c6-a0a5-f313b672ff70"))
+	(symbol (lib_id "power:PWR_FLAG") (at 215.9 59.69 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3234e0c9-688e-44e4-a28a-2c944fb649d0")
+		(property "Reference" "#FLG03" (at 215.9 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 215 56 0) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "ac294bfd-8dbe-4465-b0cf-c47673c687e6")) (instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "#FLG03") (unit 1))))
+	)
+	(global_label "1V1" (shape passive) (at 215.9 59.69 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e9a2f071-6385-4efa-9eef-98d3c0afe1d0"))
+	(no_connect (at 224.79 193.04) (uuid "f3b71d5e-617a-4d80-ba34-caf1af06780f"))
+	(no_connect (at 224.79 165.1) (uuid "6ea4e469-15ad-47a8-8524-4187fbfad601"))
+	(no_connect (at 224.79 177.8) (uuid "7f028dcc-76d4-4a04-938a-e2dc839a87cc"))
+	(no_connect (at 224.79 203.2) (uuid "440cdaf3-cac2-496c-9906-8896e7d0373b"))
+	(no_connect (at 224.79 172.72) (uuid "ba456b34-5bb1-4947-ab12-9bb91867d533"))
+	(no_connect (at 224.79 167.64) (uuid "bc9d96f4-b6c9-432a-ba73-48958b3ed7e7"))
+	(no_connect (at 224.79 190.5) (uuid "2ff14a2d-d03e-45a4-8817-a9ab3a59814f"))
+	(no_connect (at 224.79 170.18) (uuid "92451d30-9fde-4c18-a69f-c1286ea9c803"))
+	(no_connect (at 224.79 195.58) (uuid "3212192d-9786-4b8b-8edf-f35334e759b1"))
+	(no_connect (at 224.79 187.96) (uuid "cbfb1aa7-fb97-481d-8fa0-85a62389fe5b"))
+	(no_connect (at 224.79 180.34) (uuid "d76faa67-f5ea-43ff-bd02-3836b5df5b00"))
+	(no_connect (at 224.79 162.56) (uuid "406fec40-e5fe-4fe4-b993-fffb3332af9c"))
+	(no_connect (at 224.79 185.42) (uuid "37b6d834-e1b4-447a-93d8-00c85bdf6e1e"))
+	(no_connect (at 224.79 218.44) (uuid "58fe8430-3ea9-4e34-b42f-b78d12e59aa6"))
+	(no_connect (at 224.79 175.26) (uuid "db09bd64-ecbb-4011-b6df-e3b03e9f4ef0"))
+	(no_connect (at 224.79 182.88) (uuid "f3a32373-f3b7-46cf-920e-52058de04d72"))
+	(no_connect (at 224.79 200.66) (uuid "d1e52059-c45f-42c1-9dbe-653b22b01020"))
+	(symbol (lib_id "power:PWR_FLAG") (at 146.05 137.16 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "99290280-eb95-4912-8afd-f68503ef6e77")
+		(property "Reference" "#FLG06" (at 146.05 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 148.59 137.16 0) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "f655f5bd-3cc9-4442-8119-7007e2e2b85f")) (instances (project "rp2350" (path "/f2ba56c5-3c9c-4452-9093-aae16d52698f" (reference "#FLG06") (unit 1))))
 	)
 )

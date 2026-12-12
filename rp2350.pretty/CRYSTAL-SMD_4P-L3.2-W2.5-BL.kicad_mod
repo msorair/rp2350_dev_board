@@ -1,23 +1,25 @@
 (footprint "CRYSTAL-SMD_4P-L3.2-W2.5-BL"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 0 0)
+		(at -2.362 -1.8545 0)
 		(layer "F.SilkS")
-		(uuid "69adad44-4c13-4a83-b0ea-eeebd305fa09")
+		(hide yes)
+		(uuid "11f3d665-4a6f-4b6b-8c2e-10d6f9d3d194")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.686 0.6285)
+				(thickness 0.1525)
 			)
+			(justify left bottom)
 		)
 	)
-	(property "Value" ""
+	(property "Value" "CRYSTAL-SMD_4P-L3.2-W2.5-BL"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "4283e9b6-01a0-49c4-9d4d-4c8761036392")
+		(uuid "ae9730d6-bb7b-4b20-ad8a-083a4e855d73")
 		(effects
 			(font
 				(size 1 1)
@@ -25,11 +27,11 @@
 			)
 		)
 	)
-	(property "Datasheet" ""
+	(property "Datasheet" "https://abracon.com/datasheets/ABM8-272-T3.pdf"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "416ff1f5-5b7b-4542-9c9c-6dd20f3a6beb")
+		(uuid "149a4564-2e38-4b72-b2e5-2296ddfd9413")
 		(effects
 			(font
 				(size 1 1)
@@ -37,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "12 MHz, CL 10 pF, ESR 50 Ω max"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "af06552f-115f-4ed1-a21b-9028a3eff513")
+		(uuid "5c1d65db-7dd6-47c8-b5ec-5dba3a6997f1")
 		(effects
 			(font
 				(size 1 1)
@@ -73,66 +75,67 @@
 			)
 		)
 	)
-	(fp_line
-		(start -2.257 0.25)
-		(end -2.257 1.907)
-		(stroke
-			(width 0.1525)
-			(type default)
+	(property "Manufacturer Part" "ABM8-272-T3"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "825b5214-6f0a-45be-b260-e1e127896824")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "54970fc6-e7b2-4593-840a-261f0b02b799")
 	)
-	(fp_line
-		(start -2.257 1.907)
-		(end -0.4 1.907)
-		(stroke
-			(width 0.1525)
-			(type default)
+	(property "Manufacturer" "Abracon"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01632176-73c8-49fb-b423-da36ed899215")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "3f825b61-16a1-4e05-a988-2eb04f3ab444")
 	)
-	(fp_line
-		(start -2.0285 -1.6785)
-		(end 2.0285 -1.6785)
-		(stroke
-			(width 0.1525)
-			(type default)
+	(property "Supplier Part" "C20625731"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8c74241-b8e3-46ee-a3cd-f2aed89fa352")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "d3122383-4122-4d2f-b639-b89b4663e741")
 	)
-	(fp_line
-		(start -2.0285 1.6785)
-		(end -2.0285 -1.6785)
-		(stroke
-			(width 0.1525)
-			(type default)
+	(property "Supplier" "LCSC"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "10645bc9-e423-48c4-a680-3aed82246126")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "3184a511-d211-41cc-a2c8-3a8f6b18ba35")
 	)
-	(fp_line
-		(start 2.0285 -1.6785)
-		(end 2.0285 1.6785)
-		(stroke
-			(width 0.1525)
-			(type default)
+	(property "LCSC Part Name" "ABM8-272-T3 12 MHz"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f3b2678-a106-4704-b338-73d2603b13ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "fbc138d1-8a83-46c0-a21b-14bf16cc00ec")
 	)
-	(fp_line
-		(start 2.0285 1.6785)
-		(end -2.0285 1.6785)
-		(stroke
-			(width 0.1525)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "6d95d492-b93b-456a-8bad-3c2189d46972")
-	)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center -1.27 0.889)
 		(end -1.143 0.889)
@@ -144,16 +147,60 @@
 		(layer "Dwgs.User")
 		(uuid "6973ff8e-0a79-4fc8-97cf-4924be683382")
 	)
-	(fp_rect
-		(start -2.05 -1.7)
-		(end 2.05 1.7)
+	(fp_poly
+		(pts
+			(xy 0.34 1.51) (xy 1.86 1.51) (xy 1.86 0.19) (xy 1.66 0.19) (xy 1.66 -0.19) (xy 1.86 -0.19) (xy 1.86 -1.51)
+			(xy 0.34 -1.51) (xy 0.34 -1.31) (xy -0.34 -1.31) (xy -0.34 -1.51) (xy -1.86 -1.51) (xy -1.86 -0.19)
+			(xy -1.66 -0.19) (xy -1.66 0.19) (xy -1.86 0.19) (xy -1.86 1.51) (xy -0.34 1.51) (xy -0.34 1.31)
+			(xy 0.34 1.31)
+		)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "c58caff7-f585-4f02-8465-66a8e06dea09")
+		(uuid "dad3e10d-c755-4289-a6e9-ca6ea9c207dc")
+	)
+	(fp_line
+		(start -2.257 0.25)
+		(end -2.257 1.907)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "54970fc6-e7b2-4593-840a-261f0b02b799")
+	)
+	(fp_line
+		(start -2.257 1.907)
+		(end -0.4 1.907)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3f825b61-16a1-4e05-a988-2eb04f3ab444")
+	)
+	(fp_line
+		(start -2.0285 -1.6785)
+		(end 2.0285 -1.6785)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d3122383-4122-4d2f-b639-b89b4663e741")
+	)
+	(fp_line
+		(start -2.0285 1.6785)
+		(end -2.0285 -1.6785)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3184a511-d211-41cc-a2c8-3a8f6b18ba35")
 	)
 	(fp_line
 		(start -1.6 -1.25)
@@ -194,6 +241,26 @@
 		)
 		(layer "F.Fab")
 		(uuid "553e0ffc-749a-4b5b-8487-d9c614fe6318")
+	)
+	(fp_line
+		(start 2.0285 -1.6785)
+		(end 2.0285 1.6785)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "fbc138d1-8a83-46c0-a21b-14bf16cc00ec")
+	)
+	(fp_line
+		(start 2.0285 1.6785)
+		(end -2.0285 1.6785)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "6d95d492-b93b-456a-8bad-3c2189d46972")
 	)
 	(fp_poly
 		(pts
@@ -292,15 +359,4 @@
 		(uuid "b9d8ff79-863a-4f0b-bc42-b089473b147e")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/CRYSTAL-SMD_4P-L3.2-W2.5-BL.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
-	)
 )

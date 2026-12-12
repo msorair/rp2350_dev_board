@@ -1,23 +1,25 @@
 (footprint "SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 0 0)
+		(at -2.9725 -4.782 0)
 		(layer "F.SilkS")
-		(uuid "e8a5e3fe-9935-4b7c-aaef-85e97ded9265")
+		(hide yes)
+		(uuid "63d4998e-3717-4320-acbd-c8017fc4e392")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.686 0.6285)
+				(thickness 0.1525)
 			)
+			(justify left bottom)
 		)
 	)
-	(property "Value" ""
+	(property "Value" "SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "8105fa7a-08ff-4d82-aa01-a19b491b6942")
+		(uuid "ad35b0fc-f588-4fe4-abbf-c8e24253d5e7")
 		(effects
 			(font
 				(size 1 1)
@@ -25,11 +27,11 @@
 			)
 		)
 	)
-	(property "Datasheet" ""
+	(property "Datasheet" "https://item.szlcsc.com/datasheet/W25Q128JVSIQ/98729.html"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c26033d8-b12d-4228-83a0-52119ff7caa9")
+		(uuid "fe3eff2d-6e10-4712-a5a1-59b473d4150c")
 		(effects
 			(font
 				(size 1 1)
@@ -37,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "接口类型:SPI;存储容量:128Mbit;时钟频率(fc):133MHz;"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "52e22df4-6528-4df6-b011-5744d6c4ac01")
+		(uuid "4c5edab6-4883-49ad-88e6-05669e99e1e5")
 		(effects
 			(font
 				(size 1 1)
@@ -73,68 +75,67 @@
 			)
 		)
 	)
-	(fp_line
-		(start -2.6385 -2.1765)
-		(end 2.6385 -2.1765)
-		(stroke
-			(width 0.1525)
-			(type default)
+	(property "Manufacturer Part" "W25Q128JVSIQ"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e34eff7-a0ef-4b23-a46b-0ef77ac14b9f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "fc74be2d-6bb4-444a-81ce-386f2efd1ca8")
 	)
-	(fp_line
-		(start -2.6385 2.1765)
-		(end -2.6385 -2.1765)
-		(stroke
-			(width 0.1525)
-			(type default)
+	(property "Manufacturer" "Winbond(华邦)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1212a77d-cb36-4209-a242-54813b1dd7e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "8b6b59b5-3dce-493c-b464-2f18fc1c2d84")
 	)
-	(fp_line
-		(start 2.6385 -2.1765)
-		(end 2.6385 2.1765)
-		(stroke
-			(width 0.1525)
-			(type default)
+	(property "Supplier Part" "C97521"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "360feeb8-7c6d-494e-b5c7-e19f35216b58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "fa10c888-8882-48f2-a337-c6775870a230")
 	)
-	(fp_line
-		(start 2.6385 2.1765)
-		(end -2.6385 2.1765)
-		(stroke
-			(width 0.1525)
-			(type default)
+	(property "Supplier" "LCSC"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc365574-8ed9-424d-bee8-c47fcc260cfb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "a776846b-236e-4788-8d9f-c9bc8749ab05")
 	)
-	(fp_circle
-		(center -2.6725 3.53)
-		(end -2.522 3.53)
-		(stroke
-			(width 0.3)
-			(type default)
+	(property "LCSC Part Name" "编带 支持双路/四路SPI接口的3V、128Mbit 串行闪存"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d34fb979-fdf9-46ac-9280-6c1338849866")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "e866d526-1feb-4685-abc4-202148b4a4d8")
 	)
-	(fp_circle
-		(center -1.905 1.424)
-		(end -1.755 1.424)
-		(stroke
-			(width 0.3)
-			(type default)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "6635500c-5db8-4a47-b3c0-e088b7435e4d")
-	)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center -1.905 4.35)
 		(end -1.755 4.35)
@@ -146,16 +147,42 @@
 		(layer "Dwgs.User")
 		(uuid "d72d3c6d-a7c5-469a-8c38-459e34966e93")
 	)
-	(fp_rect
-		(start -2.8905 -4.905)
-		(end 2.8905 4.905)
+	(fp_poly
+		(pts
+			(xy -1.53 -4.715) (xy -2.28 -4.715) (xy -2.28 -2.7) (xy -2.675 -2.7) (xy -2.675 2.7) (xy -2.28 2.7)
+			(xy -2.28 4.715) (xy -1.53 4.715) (xy -1.53 2.7) (xy -1.01 2.7) (xy -1.01 4.715) (xy -0.26 4.715)
+			(xy -0.26 2.7) (xy 0.26 2.7) (xy 0.26 4.715) (xy 1.01 4.715) (xy 1.01 2.7) (xy 1.53 2.7) (xy 1.53 4.715)
+			(xy 2.28 4.715) (xy 2.28 2.7) (xy 2.675 2.7) (xy 2.675 -2.7) (xy 2.28 -2.7) (xy 2.28 -4.715) (xy 1.53 -4.715)
+			(xy 1.53 -2.7) (xy 1.01 -2.7) (xy 1.01 -4.715) (xy 0.26 -4.715) (xy 0.26 -2.7) (xy -0.26 -2.7) (xy -0.26 -4.715)
+			(xy -1.01 -4.715) (xy -1.01 -2.7) (xy -1.53 -2.7)
+		)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "4c958587-6af9-44d2-b8dd-83ca7bfbc054")
+		(uuid "a29cf947-bb78-4623-97cf-ecfb0a828791")
+	)
+	(fp_line
+		(start -2.6385 -2.1765)
+		(end 2.6385 -2.1765)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "fc74be2d-6bb4-444a-81ce-386f2efd1ca8")
+	)
+	(fp_line
+		(start -2.6385 2.1765)
+		(end -2.6385 -2.1765)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "8b6b59b5-3dce-493c-b464-2f18fc1c2d84")
 	)
 	(fp_line
 		(start -2.615 -2.64)
@@ -196,6 +223,48 @@
 		)
 		(layer "F.Fab")
 		(uuid "51310426-0add-4b60-b5d4-90c651179828")
+	)
+	(fp_line
+		(start 2.6385 -2.1765)
+		(end 2.6385 2.1765)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "fa10c888-8882-48f2-a337-c6775870a230")
+	)
+	(fp_line
+		(start 2.6385 2.1765)
+		(end -2.6385 2.1765)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "a776846b-236e-4788-8d9f-c9bc8749ab05")
+	)
+	(fp_circle
+		(center -2.6725 3.53)
+		(end -2.522 3.53)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e866d526-1feb-4685-abc4-202148b4a4d8")
+	)
+	(fp_circle
+		(center -1.905 1.424)
+		(end -1.755 1.424)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6635500c-5db8-4a47-b3c0-e088b7435e4d")
 	)
 	(fp_poly
 		(pts
@@ -462,15 +531,4 @@
 		(uuid "f23baa44-c519-46b6-87b5-c5ed4b2c4975")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/SOIC-8_L5.3-W5.3-H1.9-LS7.9-P1.27.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
-	)
 )

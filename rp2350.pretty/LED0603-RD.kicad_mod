@@ -1,23 +1,25 @@
 (footprint "LED0603-RD"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 0 0)
+		(at -1.565 -0.9585 0)
 		(layer "F.SilkS")
-		(uuid "036c4aa9-23a6-44f3-b518-e9a71e5aa1e4")
+		(hide yes)
+		(uuid "c9dfd6f5-28a1-4f21-a324-2852abad501e")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.686 0.6285)
+				(thickness 0.1525)
 			)
+			(justify left bottom)
 		)
 	)
-	(property "Value" ""
+	(property "Value" "LED0603-RD"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "cf8e2702-98d5-4f84-9d3e-079878814318")
+		(uuid "59da4211-bf62-4da6-9dc1-bd908a03a347")
 		(effects
 			(font
 				(size 1 1)
@@ -25,11 +27,11 @@
 			)
 		)
 	)
-	(property "Datasheet" ""
+	(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20160616/1466072038404.pdf"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c100e3f7-3717-437b-82da-21123484d1d5")
+		(uuid "b1186283-d847-48b1-9bcf-b792274ea4f3")
 		(effects
 			(font
 				(size 1 1)
@@ -37,11 +39,11 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Description" "发光颜色:红色;功率:-;正向电流:-;主波长:-;二极管配置:-;透镜颜色:-;色温:-;发光角度:-;载带方式:-;工作温度:-40°C~+85°C;"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ade86e6d-c7aa-4fd4-8775-c88d53c402e7")
+		(uuid "d014ae0f-722c-4436-b978-71afbd627624")
 		(effects
 			(font
 				(size 1 1)
@@ -73,166 +75,67 @@
 			)
 		)
 	)
-	(fp_line
-		(start -1.4895 -0.4545)
-		(end -1.1895 -0.7545)
-		(stroke
-			(width 0.15)
-			(type default)
+	(property "Manufacturer Part" "KT-0603R"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "02ba0a04-6874-4d2b-b920-818e97b5e8ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "d5729c45-548e-40ea-9fd6-0263a14644b8")
 	)
-	(fp_line
-		(start -1.4895 -0.354)
-		(end -1.4895 -0.4545)
-		(stroke
-			(width 0.15)
-			(type default)
+	(property "Manufacturer" "KENTO"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63ebc929-b9ec-40c8-bdd2-b6e67cc8fc2e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "469b7d8f-c7a0-442d-8e74-a00ad6b26830")
 	)
-	(fp_line
-		(start -1.4895 -0.354)
-		(end -1.4895 0.346)
-		(stroke
-			(width 0.15)
-			(type default)
+	(property "Supplier Part" "C2286"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df9b5394-4675-43db-a73d-0b59fcf743cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "72878589-1b4a-4690-9225-bf395161ab51")
 	)
-	(fp_line
-		(start -1.4895 0.346)
-		(end -1.4895 0.446)
-		(stroke
-			(width 0.15)
-			(type default)
+	(property "Supplier" "LCSC"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8aa0b050-feff-4e0b-a28d-e983d8007497")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "0d258772-35be-4c7b-ac09-6e3e69a18ac9")
 	)
-	(fp_line
-		(start -1.4895 0.446)
-		(end -1.1895 0.746)
-		(stroke
-			(width 0.15)
-			(type default)
+	(property "LCSC Part Name" "0603 红灯 高亮"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "101d9c35-dbdd-43ae-a61e-39f5cf153812")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "71726803-6c85-4254-99bc-ed3e785e4e55")
 	)
-	(fp_line
-		(start -0.1395 -0.7545)
-		(end -1.1895 -0.7545)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "3eaa98c6-7a7d-4470-afcd-bb72cd114a36")
-	)
-	(fp_line
-		(start -0.1395 0.746)
-		(end -1.1895 0.746)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "18d2e519-9903-4f16-baa1-e7e23854b53a")
-	)
-	(fp_line
-		(start 0.2105 0.3235)
-		(end -0.1195 -0.0065)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "f351093c-ac45-4897-a61e-92b997e20cd6")
-	)
-	(fp_line
-		(start 0.2205 -0.3565)
-		(end 0.2205 -0.3465)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "0c8ea508-33fa-469a-9c39-fb11fefa60de")
-	)
-	(fp_line
-		(start 0.2205 -0.3565)
-		(end 0.2205 0.3235)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "9b002afa-1f45-4837-aa6c-2d058d96416a")
-	)
-	(fp_line
-		(start 0.2205 -0.3465)
-		(end -0.1195 -0.0065)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "248439f5-e8ba-42ac-83d2-43f3121abef5")
-	)
-	(fp_line
-		(start 0.2205 -0.0065)
-		(end -0.1195 -0.0065)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "3fe9d844-2478-408d-8dc8-8484373d2965")
-	)
-	(fp_line
-		(start 0.2205 0.3235)
-		(end 0.2105 0.3235)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "4142cffe-eed8-4b08-b9e0-8504a68353d8")
-	)
-	(fp_line
-		(start 0.2405 -0.7565)
-		(end 1.3905 -0.7565)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "7cb692fa-88e9-413f-82f9-5890a0abb82e")
-	)
-	(fp_line
-		(start 0.2405 0.7435)
-		(end 1.3905 0.7435)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "90a139fe-e736-4894-9113-b229260b98f6")
-	)
-	(fp_line
-		(start 1.3905 -0.7565)
-		(end 1.3905 0.7235)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "8c1653e1-5158-48da-89ee-6c3ef132e860")
-	)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(xy -1.07 -0.0615) (xy -0.53 -0.0615) (xy -0.53 0.0685) (xy -1.07 0.0685)
@@ -269,16 +172,67 @@
 		(layer "Dwgs.User")
 		(uuid "ba7ab63f-f343-4244-9c3a-cba6c62eeed1")
 	)
-	(fp_rect
-		(start -1.4495 -0.6755)
-		(end 1.4495 0.708933)
+	(fp_poly
+		(pts
+			(xy 1.2595 0.46) (xy 1.2595 -0.46) (xy -1.2595 -0.46) (xy -1.2595 0.46)
+		)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "291d1241-bd05-4ec1-8785-7592cfce1f1b")
+		(uuid "49db01f4-aa2c-42b5-ba00-f41d2ae28afe")
+	)
+	(fp_line
+		(start -1.4895 -0.4545)
+		(end -1.1895 -0.7545)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d5729c45-548e-40ea-9fd6-0263a14644b8")
+	)
+	(fp_line
+		(start -1.4895 -0.354)
+		(end -1.4895 -0.4545)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "469b7d8f-c7a0-442d-8e74-a00ad6b26830")
+	)
+	(fp_line
+		(start -1.4895 -0.354)
+		(end -1.4895 0.346)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "72878589-1b4a-4690-9225-bf395161ab51")
+	)
+	(fp_line
+		(start -1.4895 0.346)
+		(end -1.4895 0.446)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0d258772-35be-4c7b-ac09-6e3e69a18ac9")
+	)
+	(fp_line
+		(start -1.4895 0.446)
+		(end -1.1895 0.746)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "71726803-6c85-4254-99bc-ed3e785e4e55")
 	)
 	(fp_line
 		(start -0.7995 -0.4)
@@ -301,6 +255,106 @@
 		(uuid "0e3a4c56-bd06-49ee-bd52-6c4c76d6543a")
 	)
 	(fp_line
+		(start -0.1395 -0.7545)
+		(end -1.1895 -0.7545)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3eaa98c6-7a7d-4470-afcd-bb72cd114a36")
+	)
+	(fp_line
+		(start -0.1395 0.746)
+		(end -1.1895 0.746)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "18d2e519-9903-4f16-baa1-e7e23854b53a")
+	)
+	(fp_line
+		(start 0.2105 0.3235)
+		(end -0.1195 -0.0065)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f351093c-ac45-4897-a61e-92b997e20cd6")
+	)
+	(fp_line
+		(start 0.2205 -0.3565)
+		(end 0.2205 -0.3465)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0c8ea508-33fa-469a-9c39-fb11fefa60de")
+	)
+	(fp_line
+		(start 0.2205 -0.3565)
+		(end 0.2205 0.3235)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "9b002afa-1f45-4837-aa6c-2d058d96416a")
+	)
+	(fp_line
+		(start 0.2205 -0.3465)
+		(end -0.1195 -0.0065)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "248439f5-e8ba-42ac-83d2-43f3121abef5")
+	)
+	(fp_line
+		(start 0.2205 -0.0065)
+		(end -0.1195 -0.0065)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3fe9d844-2478-408d-8dc8-8484373d2965")
+	)
+	(fp_line
+		(start 0.2205 0.3235)
+		(end 0.2105 0.3235)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4142cffe-eed8-4b08-b9e0-8504a68353d8")
+	)
+	(fp_line
+		(start 0.2405 -0.7565)
+		(end 1.3905 -0.7565)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "7cb692fa-88e9-413f-82f9-5890a0abb82e")
+	)
+	(fp_line
+		(start 0.2405 0.7435)
+		(end 1.3905 0.7435)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "90a139fe-e736-4894-9113-b229260b98f6")
+	)
+	(fp_line
 		(start 0.8005 -0.4)
 		(end 0.8005 0.4)
 		(stroke
@@ -319,6 +373,16 @@
 		)
 		(layer "F.Fab")
 		(uuid "21c48a21-0460-4e15-8922-4015d7f3605c")
+	)
+	(fp_line
+		(start 1.3905 -0.7565)
+		(end 1.3905 0.7235)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "8c1653e1-5158-48da-89ee-6c3ef132e860")
 	)
 	(fp_poly
 		(pts
@@ -381,15 +445,4 @@
 		(uuid "91bd3916-7b5d-4839-9101-dfce16f01959")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/LED0603-RD.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
-	)
 )

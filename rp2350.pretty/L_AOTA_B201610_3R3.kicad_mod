@@ -1,0 +1,273 @@
+(footprint "L_AOTA_B201610_3R3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.219 -1.219 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a8f75f64-285b-486d-9f22-13250e8c2409")
+		(effects
+			(font
+				(size 0.686 0.6285)
+				(thickness 0.1525)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "L_AOTA_B201610_3R3"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "39d87b13-cfff-4180-8df4-3cd57ab448b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://abracon.com/datasheets/AOTA-B201610S3R3-101-T.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5fa82b01-f5ff-4f79-89af-3edb427bb03a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "3.3 µH; 标记端接 1V1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "73f77981-16b5-4b8d-841f-1bb615b3e19e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3DModel_Q" "a55b2a4f89dd48259c0ccc88954adb93"
+		(at 0 0 0)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "c6823d32-353b-4111-8be6-15430395dcbf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3D_Size" "2 1.6"
+		(at 0 0 0)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "4acf50c3-77b3-49f7-ab89-ea05ddab5833")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part" "AOTA-B201610S3R3-101-T"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9e2813d1-31eb-4d8e-a991-3b2eb286bbbb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "ABRACON"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4778157e-36fe-4530-b4f3-59cb6b865fe4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part" "C42411119"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0d4024e1-5a77-47e8-9c10-30b6c9d5f6b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier" "LCSC"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ec8dfc4-2b13-4132-ae70-bc6acc989b75")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part Name" "3.3µH 0806 2.1A 有极性电感"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "100f9e7d-8e52-47ff-bbdd-ecd75476b876")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.29 -0.86) (xy -0.29 -0.91) (xy -1.11 -0.91) (xy -1.11 0.91) (xy -0.29 0.91) (xy -0.29 0.86)
+			(xy 0.29 0.86) (xy 0.29 0.91) (xy 1.11 0.91) (xy 1.11 -0.91) (xy 0.29 -0.91) (xy 0.29 -0.86)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c4661db0-b001-4bd3-bc7d-4a500fb50563")
+	)
+	(fp_line
+		(start -1.27 -1.12)
+		(end 1.27 -1.12)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3fd40159-4286-4187-9ffc-d482426d852f")
+	)
+	(fp_line
+		(start -1 -0.8)
+		(end 1 -0.8)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "8eb326a3-cdfb-4cd9-8f26-1bedb298ee25")
+	)
+	(fp_line
+		(start -1 0.8)
+		(end -1 -0.8)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f0fed269-3b37-4d3f-b117-2f4572e2f9d0")
+	)
+	(fp_line
+		(start 1 -0.8)
+		(end 1 0.8)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e7573c9c-8a3f-453b-9d61-bad58a60aefd")
+	)
+	(fp_line
+		(start 1 0.8)
+		(end -1 0.8)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f813970a-986c-4f82-bc6e-0fe864a00114")
+	)
+	(fp_line
+		(start 1.27 1.12)
+		(end -1.27 1.12)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "86693c04-c226-4cef-bfe5-4133b5804365")
+	)
+	(fp_poly
+		(pts
+			(xy -0.944567 -0.822961) (xy -0.977039 -0.855433) (xy -1.022961 -0.855433) (xy -1.055433 -0.822961)
+			(xy -1.055433 -0.777039) (xy -1.022961 -0.744567) (xy -0.977039 -0.744567) (xy -0.944567 -0.777039)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "159770cf-81ef-42e3-8c3f-f8f1e03ef6a9")
+	)
+	(fp_poly
+		(pts
+			(xy -1 -0.8) (xy -0.4 -0.8) (xy -0.4 0.8) (xy -1 0.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "0a1562f7-42ca-4183-9d1c-d8ae5ff9de32")
+	)
+	(fp_poly
+		(pts
+			(xy 0.4 -0.8) (xy 1 -0.8) (xy 1 0.8) (xy 0.4 0.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "be555cd4-8bf5-4fe6-b6a9-debc85f4df62")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "52f26be4-adc9-4172-ab22-97da6d22bb32")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.7 0)
+		(size 0.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2b7859f5-4a34-4577-89f5-123b9a1f1870")
+	)
+	(pad "2" smd rect
+		(at 0.7 0)
+		(size 0.7 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "12987f1c-cb3e-46d1-a8a8-a03f6d5df72f")
+	)
+	(embedded_fonts no)
+)

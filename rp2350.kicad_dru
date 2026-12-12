@@ -1,0 +1,12 @@
+(version 1)
+
+(rule "Copper to routed profile"
+    (constraint edge_clearance (min 0.20mm)))
+
+(rule "H4 left castellations"
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('H4') && (A.Pad_Number == '1' || A.Pad_Number == '3' || A.Pad_Number == '5' || A.Pad_Number == '7' || A.Pad_Number == '9' || A.Pad_Number == '11' || A.Pad_Number == '13' || A.Pad_Number == '15' || A.Pad_Number == '17' || A.Pad_Number == '19')")
+    (constraint edge_clearance (min -1mm)))
+
+(rule "H5 right castellations"
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('H5') && (A.Pad_Number == '2' || A.Pad_Number == '4' || A.Pad_Number == '6' || A.Pad_Number == '8' || A.Pad_Number == '10' || A.Pad_Number == '12' || A.Pad_Number == '14' || A.Pad_Number == '16' || A.Pad_Number == '18' || A.Pad_Number == '20')")
+    (constraint edge_clearance (min -1mm)))
